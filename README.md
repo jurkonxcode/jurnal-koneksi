@@ -55,7 +55,6 @@ Hasil pengukuran utang CSS (`css/style.css`, 136 KB, 1.7 ribu baris):
 
 Yang TIDAK diubah, dan alasannya:
 - `document.write` di `js/bahasa-muat.js` dan `js/tema.js`: sengaja, karena kamus bahasa harus sudah ada sebelum `i18n.js` berjalan. Memuat dengan `async` akan membuat teks Indonesia berkedip. Berkasnya sama-asal (bukan lintas situs), jadi tidak terkena pemblokiran Chrome.
-- Email kontak (`journalconnection@aol.com` di `js/config.js` vs `jurkon@yahoo.com` di `js/kontak.js` dan `security.txt`): ini keputusanmu alamat mana yang dipakai. Setelah dipilih, ubah satu alamat di tiga tempat itu.
 - `sql/025_kunci_kolom_insert.sql` tetap hilang (lihat temuan 1 di bawah); butuh SQL baru dan uji di database.
 
 ---
@@ -79,7 +78,6 @@ Catatan:
 
 Temuan yang belum dikerjakan:
 1. **`sql/025_kunci_kolom_insert.sql` tidak ada di repo** padahal dicatat di README dan HANDOFF (status "belum dijalankan"). Celahnya: anggota login bisa memalsukan `created_at`, `dilihat`, dan `disorot` lewat API. Cek di Supabase: `select tgname from pg_trigger where tgname = 'a0_kunci_kolom_trg';` (0 baris = belum ada). Berkas perlu dibuat ulang dari rancangan di bagian "Migrasi 025" HANDOFF, diuji, lalu dijalankan.
-2. Email kontak tidak seragam: `js/config.js` memakai `journalconnection@aol.com`, sedangkan `js/kontak.js` dan `.well-known/security.txt` memakai `jurkon@yahoo.com`.
 3. ~~Kode ganda `htmlPost` dan `pasangAksiPost`~~: SELESAI 3 November malam (lihat bagian paling atas).
 4. Periksa *Enforce HTTPS* di Pages dan ganti `document.write` di `js/bahasa-muat.js` dan `js/info-muat.js`.
 
@@ -288,7 +286,6 @@ Sisa pekerjaan teknis (urut prioritas):
 1. Cadangan data pertama, lalu admin kedua dan catatan aksi MFA ke Jejak audit.
 2. Notifikasi "kapsul terbuka" (butuh pg_cron atau pemeriksaan saat aplikasi dibuka).
 3. ~~Hapus kode ganda `htmlPost` dan `pasangAksiPost`~~ (selesai 3 November malam).
-4. Satukan email kontak (`js/config.js` memakai `journalconnection@aol.com`; `js/kontak.js` dan `security.txt` memakai `jurkon@yahoo.com`).
 5. Rapikan kamus bahasa (dua kunci yatim: `auth.google`, `auth.gagalGoogle`) dan jalankan `tools/cek-bahasa.js` otomatis.
 6. CI GitHub Actions: jalankan `node tools/cek-bahasa.js` dan `node tools/uji-browser.js --cepat` otomatis tiap push (alat ujinya sudah ada sejak 3 November malam; tinggal workflow-nya).
 7. Utang teknis: pembanding gambar sebelum-sesudah lalu gabungkan lapisan CSS timpa (lihat pengukuran di atas), runner migrasi SQL + tabel pencatat (nomor ganda 035, 036, 040 dan 025 hilang), CSP `style-src 'unsafe-inline'`, header HTTP via Cloudflare, kebijakan like/follow antar pengguna yang saling blokir.
