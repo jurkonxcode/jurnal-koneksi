@@ -97,7 +97,7 @@
     const ext = ekstDari(m.media_path);
     let dasar = String(m.media_nama || '').replace(/\.[A-Za-z0-9]{1,5}$/, '')
       .replace(/[\u0000-\u001f\u007f\\\/:*?"<>|\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]/g, '').replace(/\s+/g, ' ').trim().slice(0, 90);
-    if (!dasar) dasar = m.media_jenis === 'dokumen' ? 'dokumen' : 'jurkon-' + (m.media_jenis === 'foto' ? 'foto' : 'suara');
+    if (!dasar) dasar = m.media_jenis === 'dokumen' ? 'dokumen' : 'jurnalkoneksi-' + (m.media_jenis === 'foto' ? 'foto' : 'suara');
     return dasar + (ext ? '.' + ext : '');
   }
   function kartuDok(m) {

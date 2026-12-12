@@ -1,7 +1,7 @@
 -- JURNAL KONEKSI 042: pesan sambutan otomatis untuk pengguna baru + kerangka asisten (balasan "hi/halo").
 --
 -- Cara kerja:
---   * Akun resmi pengirim: username 'jurkon'. Akun ini HARUS ada (lihat 009_akun_resmi.sql).
+--   * Akun resmi pengirim: username 'jurnalkoneksi'. Akun ini HARUS ada (lihat 009_akun_resmi.sql).
 --   * Klien (js/nav.js) memanggil kirim_sambutan(bahasa_perangkat) sekali per pengguna. Bahasa dibaca dari ponsel/browser
 --     (I18n.deteksi), bukan pilihan manual. Fungsi ini idempoten: tiap pengguna hanya dikirimi satu kali.
 --   * Semua pengguna yang SUDAH ada saat migrasi ini dijalankan ditandai "sudah", jadi tidak ikut dikirimi.
@@ -242,7 +242,7 @@ begin
   get diagnostics baris = row_count;
   if baris = 0 then return 'sudah'; end if;
 
-  select id into pengirim from profiles where username = 'jurkon';
+  select id into pengirim from profiles where username = 'jurnalkoneksi';
   select coalesce(nullif(btrim(nama), ''), username), username into nama_p, uname from profiles where id = uid;
   if pengirim is null or pengirim = uid or nama_p is null then
     delete from sambutan_terkirim where user_id = uid;       -- belum bisa; coba lagi di kunjungan berikutnya
@@ -278,7 +278,7 @@ revoke execute on function kirim_sambutan(text) from public, anon;
 grant execute on function kirim_sambutan(text) to authenticated;
 
 -- ---------------------------------------------------------------- E. kerangka asisten
--- Titik sambung asisten. Dipanggil untuk SETIAP pesan pengguna ke akun resmi 'jurkon'.
+-- Titik sambung asisten. Dipanggil untuk SETIAP pesan pengguna ke akun resmi 'jurnalkoneksi'.
 -- Sekarang: hanya menjawab sapaan dengan balasan sementara. Nanti: ganti isi fungsi ini dengan pemanggilan asisten sungguhan.
 create or replace function asisten_balas(p_percakapan uuid, p_pengguna uuid, p_pengirim uuid, p_teks text) returns void
 language plpgsql security definer set search_path = public as $$
@@ -302,7 +302,7 @@ create or replace function asisten_pesan_masuk() returns trigger
 language plpgsql security definer set search_path = public as $$
 declare pengirim uuid; pengguna uuid;
 begin
-  select id into pengirim from profiles where username = 'jurkon';
+  select id into pengirim from profiles where username = 'jurnalkoneksi';
   if pengirim is null or new.sender_id = pengirim then return new; end if;
   select case when user_a = pengirim then user_b when user_b = pengirim then user_a end
     into pengguna from conversations where id = new.conversation_id;
@@ -321,7 +321,7 @@ notify pgrst, 'reload schema';
 
 -- PEMERIKSAAN (jalankan terpisah):
 --   select count(*) from sambutan_terkirim;                     -- = jumlah profil saat migrasi
---   select id from profiles where username = 'jurkon';          -- harus 1 baris
+--   select id from profiles where username = 'jurnalkoneksi';          -- harus 1 baris
 -- MEMBATALKAN:
 --   drop trigger asisten_pesan_trg on messages;
 --   drop function kirim_sambutan(text), asisten_balas(uuid,uuid,uuid,text), asisten_pesan_masuk();
