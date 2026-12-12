@@ -1,7 +1,7 @@
 // Isi dengan data dari Supabase > Project Settings > API
 // HANYA pakai "anon public key". JANGAN PERNAH pakai service_role key.
-const SUPABASE_URL = 'https://yghgmfvlthzcuhelqesr.supabase.co';
-const SUPABASE_ANON_KEY = 'sb_publishable_kRhUqqmzTHW7igXOPPrcZA_VRHQ9C94';
+const SUPABASE_URL = 'https://tpgxwybhhdnclsnkmjpx.supabase.co';
+const SUPABASE_ANON_KEY = 'sb_publishable_yHY9Z4Et88Q1WGbajwzgqA_btum4hGt';
 
 // Kunci SITUS Cloudflare Turnstile (publik, aman ditaruh di sini). Kosong = CAPTCHA mati.
 // WAJIB diisi bersamaan dengan mengaktifkan CAPTCHA di Supabase (Authentication > Attack Protection), lihat README.
