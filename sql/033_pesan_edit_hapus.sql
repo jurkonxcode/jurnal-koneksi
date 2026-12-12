@@ -1,5 +1,5 @@
 -- =====================================================================
--- JURKON 033: edit dan hapus pesan di chat (hanya milik sendiri).
+-- JURNAL KONEKSI 033: edit dan hapus pesan di chat (hanya milik sendiri).
 -- Jalankan SEKALI di Supabase: SQL Editor > New query > tempel semua > Run. Aman diulang.
 -- Prasyarat: 004, 014b, 017 sudah dijalankan. Jalankan SEBELUM mengunggah kode JS terbaru.
 --

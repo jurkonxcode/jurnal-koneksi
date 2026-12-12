@@ -1,4 +1,4 @@
--- JURKON 011: Jelajah menampilkan posting yang sedang ramai dibahas (trending).
+-- JURNAL KONEKSI 011: Jelajah menampilkan posting yang sedang ramai dibahas (trending).
 -- Jalankan SEKALI di Supabase: SQL Editor > New query > tempel semua > Run. Aman dijalankan ulang.
 -- Syarat: migrasi 010 sudah dijalankan (memakai kolom posts.dilihat). Jalankan SEBELUM mengunggah JS terbaru.
 --

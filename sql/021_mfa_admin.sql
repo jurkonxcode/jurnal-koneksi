@@ -1,4 +1,4 @@
--- JURKON 021: verifikasi 2 langkah (TOTP) admin ditegakkan di SERVER.
+-- JURNAL KONEKSI 021: verifikasi 2 langkah (TOTP) admin ditegakkan di SERVER.
 -- Jalankan di Supabase SQL Editor (setelah 002-020). Aman dijalankan ulang.
 --
 -- Aturan baru is_admin():

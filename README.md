@@ -1,4 +1,4 @@
-# Update Jurkon, 4 November 2026: tata letak profil, saklar publik, emoji
+# Update Jurnal Koneksi, 4 November 2026: tata letak profil, saklar publik, emoji
 
 Tanpa SQL, tanpa deploy Edge Function. Cukup unggah berkas lalu push (jalankan `node tools/naikkan-cache.js` dulu).
 
@@ -21,7 +21,7 @@ Uji tampilan profil di browser (Supabase tiruan berisi profil): 5 tema x 2 lebar
 
 ---
 
-# Update Jurkon, 3 November 2026 (malam): uji browser dan perapian JS/CSS
+# Update Jurnal Koneksi, 3 November 2026 (malam): uji browser dan perapian JS/CSS
 
 Tanpa SQL, tanpa deploy Edge Function. Cukup unggah berkas lalu push.
 
@@ -60,7 +60,7 @@ Yang TIDAK diubah, dan alasannya:
 
 ---
 
-# Update Jurkon, 3 November 2026 (tindak lanjut audit)
+# Update Jurnal Koneksi, 3 November 2026 (tindak lanjut audit)
 
 Perbaikan dari audit kode dan penyamaan dokumen dengan isi repo. Tanpa SQL.
 
@@ -85,7 +85,7 @@ Temuan yang belum dikerjakan:
 
 ---
 
-# Update Jurkon, 2 November 2026 (bahasa Korea dan Hindi)
+# Update Jurnal Koneksi, 2 November 2026 (bahasa Korea dan Hindi)
 
 Bahasa **한국어 (ko)** dan **हिन्दी (hi)** ditambahkan ke seluruh bagian: antarmuka aplikasi (647 kunci), landing page, halaman Tentang/Privasi/Aturan/Bantuan/Ketentuan, navigasi bahasa, hreflang, sitemap, dan versi cache.
 
@@ -107,7 +107,7 @@ Catatan:
 - Teks yang di-hardcode dalam bahasa Indonesia di beberapa halaman aplikasi (login, daftar, panel admin, dan lainnya) belum masuk kamus. Ini berlaku untuk semua bahasa, bukan hanya ko dan hi.
 - `es`, `fr`, dan `ar` sudah punya landing page, tetapi belum punya antarmuka aplikasi maupun halaman info.
 
-# Update Jurkon, 1 November 2026 (landing global)
+# Update Jurnal Koneksi, 1 November 2026 (landing global)
 
 Landing page kini punya alamat sendiri untuk 7 bahasa supaya bisa terindeks mesin pencari di luar Indonesia. Tanpa SQL.
 
@@ -129,7 +129,7 @@ Catatan:
 
 ---
 
-# Update Jurkon, 1 November 2026
+# Update Jurnal Koneksi, 1 November 2026
 
 Halaman masuk dirombak, dokumen hukum dirapikan, dan kebijakan privasi disesuaikan dengan kode. Tanpa SQL.
 
@@ -149,7 +149,7 @@ Catatan:
 
 ---
 
-# Update Jurkon, 31 Oktober 2026
+# Update Jurnal Koneksi, 31 Oktober 2026
 
 Catatan pembaruan sesi ini: kapsul waktu, perapian tampilan di Google dan WhatsApp, dan persiapan cadangan data.
 Dokumen ini juga bisa dipakai sebagai handoff untuk sesi berikutnya.
@@ -216,8 +216,8 @@ Isi paket: `tools/ganti-deskripsi.js` dan `tools/ganti-judul.js`.
 Perubahan:
 - Deskripsi (meta description dan og:description) di `index.html`, `landing.html`, `tentang.html`:
   "Sosmed buatan orang Indonesia. Nulisnya cuma 250 karakter, feed ada ujungnya, dan bisa titip catatan buat dirimu untuk setahun lagi."
-- Judul `index.html` dan `landing.html`: "Jurkon (Jurnal Koneksi) - tempat nulis catatan dan pengingat dirimu".
-- Di `index.html` atribut `data-i-doc` pada `<title>` dibuang agar JS (`js/i18n.js`) tidak menimpa judul menjadi "Beranda · Jurkon" (Googlebot menjalankan JS). Hitungan notifikasi "(3)" di judul tab tetap jalan (`js/notif.js`).
+- Judul `index.html` dan `landing.html`: "Jurnal Koneksi (Jurnal Koneksi) - tempat nulis catatan dan pengingat dirimu".
+- Di `index.html` atribut `data-i-doc` pada `<title>` dibuang agar JS (`js/i18n.js`) tidak menimpa judul menjadi "Beranda · Jurnal Koneksi" (Googlebot menjalankan JS). Hitungan notifikasi "(3)" di judul tab tetap jalan (`js/notif.js`).
 - Favicon 192 px (`assets/icons/icon-192.png`) ditambahkan agar ikon di hasil Google tidak berupa globe.
 
 Cara memasang:
@@ -234,7 +234,7 @@ git push
 ```
 
 Catatan:
-- Nama merek diseragamkan: **Jurkon** (sesuai domain) sebagai nama utama di judul, `og:site_name`, `brand_nama`, JSON-LD, dan alt logo. "Jurnal Koneksi" hanya kepanjangan (di judul beranda dan `og:title`). Nama merek tidak lagi diterjemahkan di tiap bahasa.
+- Nama merek diseragamkan: **Jurnal Koneksi** (sesuai domain) sebagai nama utama di judul, `og:site_name`, `brand_nama`, JSON-LD, dan alt logo. "Jurnal Koneksi" hanya kepanjangan (di judul beranda dan `og:title`). Nama merek tidak lagi diterjemahkan di tiap bahasa.
 - `js/landing.js` menimpa judul landing bila `hero_judul` diisi di panel admin.
 - Google butuh beberapa hari sampai beberapa minggu untuk menjelajah ulang. Pratinjau WhatsApp menyimpan cache lama; uji dengan menambahkan `?v=2` pada tautan.
 - Saat dicek (`site:jurkon.my.id`), baru `/` yang terindeks, dengan judul dan deskripsi lama.
@@ -271,7 +271,7 @@ Catatan:
 ## 5. Catatan tindak lanjut
 
 - Akun resmi sudah menulis catatan pengumuman kapsul waktu. Saran gaya: nada pribadi, tanpa daftar fitur, tanpa emoji berderet.
-- Temuan di WhatsApp: tautan `http://` dengan pratinjau generik sempat dikira phishing. Bagikan tautan dengan `https://`, tambahkan satu kalimat pribadi, dan samakan nama merek di judul dan gambar pratinjau (`assets/og.jpg`; teks di gambar perlu disamakan menjadi "Jurkon").
+- Temuan di WhatsApp: tautan `http://` dengan pratinjau generik sempat dikira phishing. Bagikan tautan dengan `https://`, tambahkan satu kalimat pribadi, dan samakan nama merek di judul dan gambar pratinjau (`assets/og.jpg`; teks di gambar perlu disamakan menjadi "Jurnal Koneksi").
 - Cloudflare: dipakai untuk DNS, Turnstile, dan bisa ditambah pembatas laju dan header keamanan (HSTS, frame-ancestors).
 
 ## 6. Belum dikonfirmasi / sisa pekerjaan
@@ -297,10 +297,10 @@ Arah fitur berikutnya: jeda sebelum kirim (catatan emosional), atur sendiri feed
 
 ## 7. Prompt pembuka untuk sesi baru
 
-> Saya melanjutkan pengembangan Jurkon (jurkonstudio/jurkon, jurkon.my.id, Supabase). Bacalah dokumen update terlampir. Saya bekerja hanya dari HP (GitHub web dan Codespaces); paket perubahan dikirim sebagai zip dengan skrip tambalan. Audit keamanan selesai, kapsul waktu dan perapian SEO sudah dibuat. Mulai dari: (pilih) cadangan data / notifikasi kapsul terbuka / jeda sebelum kirim. Unggah juga zip repo terbaru bila perlu.
+> Saya melanjutkan pengembangan Jurnal Koneksi (jurkonstudio/jurkon, jurkon.my.id, Supabase). Bacalah dokumen update terlampir. Saya bekerja hanya dari HP (GitHub web dan Codespaces); paket perubahan dikirim sebagai zip dengan skrip tambalan. Audit keamanan selesai, kapsul waktu dan perapian SEO sudah dibuat. Mulai dari: (pilih) cadangan data / notifikasi kapsul terbuka / jeda sebelum kirim. Unggah juga zip repo terbaru bila perlu.
 
 
 ## Avatar bawaan dan username awal (patch 051)
-- Akun tanpa foto kini memakai ilustrasi "benang jahit" orisinal Jurkon (`js/avatar.js`): digambar algoritma dari username, unik per akun, tanpa aset pihak lain. Foto unggahan tetap tampil di atasnya.
+- Akun tanpa foto kini memakai ilustrasi "benang jahit" orisinal Jurnal Koneksi (`js/avatar.js`): digambar algoritma dari username, unik per akun, tanpa aset pihak lain. Foto unggahan tetap tampil di atasnya.
 - `avatar(nama, ukuran, foto, seed)`: isi `seed` dengan username supaya gambar tidak berubah saat nama tampilan diganti.
 - `sql/051_username_awal_dari_email.sql`: akun baru mendapat username dari bagian depan email (contoh `budi.santoso@x.com` menjadi `budisantoso`), jatuh ke akhiran acak bila terpakai atau ke username netral bila tidak lolos aturan. Catatan: username itu publik, jadi bagian depan email ikut terlihat sampai pengguna menggantinya (sebelumnya, migrasi 002 sengaja menghindari ini).

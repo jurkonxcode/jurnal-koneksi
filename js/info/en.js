@@ -5,10 +5,10 @@ window.INFO_T = {
   catatan: 'If this translation differs from the Indonesian version, the Indonesian version prevails.',
 
   tentang: {
-    h1: 'About Jurkon',
+    h1: 'About Jurnal Koneksi',
     desc: 'A social app made in Indonesia. Notes are just 250 characters, the feed has an end, and you can leave a note for yourself a year from now.',
     html: `
-<p><b>Jurnal Koneksi</b> (Jurkon) is a minimalist social network where you write short notes and connect with other people without the excess noise.</p>
+<p><b>Jurnal Koneksi</b> (Jurnal Koneksi) is a minimalist social network where you write short notes and connect with other people without the excess noise.</p>
 
 <h3>What we stand for</h3>
 <ul>
@@ -19,7 +19,7 @@ window.INFO_T = {
 </ul>
 
 <h3>How it works</h3>
-<p>Jurkon is built with plain HTML, CSS, and JavaScript, with Supabase for the database and authentication, and is hosted on GitHub Pages. You can add it to your phone’s home screen like an app.</p>
+<p>Jurnal Koneksi is built with plain HTML, CSS, and JavaScript, with Supabase for the database and authentication, and is hosted on GitHub Pages. You can add it to your phone’s home screen like an app.</p>
 
 <h3>Important pages</h3>
 <ul>
@@ -40,7 +40,7 @@ window.INFO_T = {
     html: `
 <h3>Rules of use</h3>
 <p>Not allowed: spam, fraud, hate speech, harassment, adult content, threats, and sharing other people’s personal data. Posts and accounts that violate these rules may be removed. You can report posts and block other users at any time.</p>
-<p>Jurkon checks writing before it is sent to keep things comfortable and in line with the laws that apply in Indonesia:</p>
+<p>Jurnal Koneksi checks writing before it is sent to keep things comfortable and in line with the laws that apply in Indonesia:</p>
 <ul>
 <li><b>Cannot be sent:</b> gambling promotion (online gambling, togel, slots), adult content and sexually vulgar words, drug sales, fraudulent offers or sales of personal data, threats against others, hate speech against ethnic, religious, racial, or social groups, and national ID (KTP/NIK) numbers.</li>
 <li><b>Shown a warning:</b> rude words and phone numbers. You can soften your writing or send it anyway, but a reported post can still be reviewed and removed.</li>
@@ -65,9 +65,9 @@ window.INFO_T = {
 <details class="faq"><summary>I forgot my password.</summary><div><p>On the Sign in page, choose <b>Forgot password</b>, enter your email, then follow the link sent to that email. Check your spam folder if it hasn’t arrived within a few minutes.</p></div></details>
 <details class="faq"><summary>How do I change my email?</summary><div><p>Open Profile, tap the gear icon (Settings), fill in <b>New email</b>, then tap <b>Change email</b>. A confirmation link is sent to the new email (and may also go to the old one). The new email only takes effect after you click the link.</p></div></details>
 <details class="faq"><summary>Why can’t I change my name, username, or photo?</summary><div><p>Changes are limited per month so accounts can’t be used to impersonate or deceive. The limit resets on the 1st of each month, and your remaining allowance is shown on the Edit profile screen. A username can also only be changed once a day.</p></div></details>
-<details class="faq"><summary>What do the blue and gold checkmarks mean?</summary><div><p>A blue checkmark means the account has been reviewed and verified by the Jurkon team. A gold checkmark means an official account run directly by the Jurkon team. Press and hold the checkmark to see its description.</p></div></details>
+<details class="faq"><summary>What do the blue and gold checkmarks mean?</summary><div><p>A blue checkmark means the account has been reviewed and verified by the Jurnal Koneksi team. A gold checkmark means an official account run directly by the Jurnal Koneksi team. Press and hold the checkmark to see its description.</p></div></details>
 <h3>Writing and interacting</h3>
-<details class="faq"><summary>Why was my writing rejected or shown a warning?</summary><div><p>Jurkon checks writing before it is sent. Content such as gambling promotion, adult content, fraud, threats, hate speech, and national ID (KTP/NIK) numbers cannot be sent, while rude words and phone numbers only get a warning. Automatic checks can be wrong, so try changing your wording a little. Details are on the <a href="aturan">Rules</a> page.</p></div></details>
+<details class="faq"><summary>Why was my writing rejected or shown a warning?</summary><div><p>Jurnal Koneksi checks writing before it is sent. Content such as gambling promotion, adult content, fraud, threats, hate speech, and national ID (KTP/NIK) numbers cannot be sent, while rude words and phone numbers only get a warning. Automatic checks can be wrong, so try changing your wording a little. Details are on the <a href="aturan">Rules</a> page.</p></div></details>
 <details class="faq"><summary>Why do I see “Too fast” or “Daily limit reached”?</summary><div><p>There are limits on the number of posts, replies, messages, and likes to prevent spam. Newer accounts (roughly the first 3 days) have stricter limits. Wait a moment or try again tomorrow.</p></div></details>
 <details class="faq"><summary>How do I delete my post?</summary><div><p>Tap the trash icon on your own post, then confirm. A deleted post cannot be restored.</p></div></details>
 <details class="faq"><summary>What is the “views” count?</summary><div><p>The number of different people who have seen a post. Each person is counted once, and your own posts are not counted.</p></div></details>
@@ -80,7 +80,7 @@ window.INFO_T = {
 <details class="faq"><summary>How do I delete my account?</summary><div><p>Open Settings then choose <b>Delete account</b>. You need to type HAPUS to confirm. Deletion is permanent: your profile, posts, likes, and the messages you sent are removed and cannot be recovered. It’s best to download your data first.</p></div></details>
 <h3>Appearance</h3>
 <details class="faq"><summary>How do I change the theme?</summary><div><p>In Settings there are three theme options: Paper, Light, and Dark.</p></div></details>
-<details class="faq"><summary>Can Jurkon be installed like an app?</summary><div><p>Yes. In your phone’s browser, open the menu and choose <b>Add to Home Screen</b> or <b>Install app</b>.</p></div></details>
+<details class="faq"><summary>Can Jurnal Koneksi be installed like an app?</summary><div><p>Yes. In your phone’s browser, open the menu and choose <b>Add to Home Screen</b> or <b>Install app</b>.</p></div></details>
 <h3>Still need help?</h3>
 <p>Write to <span class="kontak-mail"></span>. Include your username and describe the problem (a screenshot helps). Never send your password.</p>`
   },
@@ -92,12 +92,12 @@ window.INFO_T = {
     html: `
 <p class="tgl">Last updated: 1 November 2026</p>
 
-<p>This policy explains what data Jurnal Koneksi (“Jurkon”, “we”) collects, what it is used for, who can see it, and what you can do with your data. We have written it as briefly and clearly as we can.</p>
+<p>This policy explains what data Jurnal Koneksi (“Jurnal Koneksi”, “we”) collects, what it is used for, who can see it, and what you can do with your data. We have written it as briefly and clearly as we can.</p>
 
 <h3>1. In short</h3>
 <ul>
 <li>We only keep the data needed to run the service.</li>
-<li>Your data is <b>not sold</b>, and Jurkon <b>shows no ads</b> and uses no ad trackers or third-party analytics tools.</li>
+<li>Your data is <b>not sold</b>, and Jurnal Koneksi <b>shows no ads</b> and uses no ad trackers or third-party analytics tools.</li>
 <li>Your email and direct messages are not shown to other users.</li>
 <li>You can download all your data and delete your account at any time from Settings on the Profile page.</li>
 </ul>
@@ -120,8 +120,8 @@ window.INFO_T = {
 
 <h3>4. Who can see what</h3>
 <ul>
-<li><b>Profiles and posts:</b> only Jurkon members who are signed in. People who are not signed in cannot read them, except for notes you yourself make public (see the next point).</li>
-<li><b>Public notes (optional, per note):</b> by default all your notes are private. If you make a note public, that note, your name, and your @username can be read by anyone through its link and can be indexed by search engines such as Google. Separately, you can tick a box so the note also appears on the public Explore page (jelajahi.html); without that tick, the note can only be read through its link. Notes that were already public before this feature existed do not appear in the list unless you tick the box yourself. You can make a note private again at any time; the link stops working immediately, but copies outside Jurkon (screenshots, search engine caches) cannot be taken back by us. Public notes must not contain links, emails, phone numbers, or @mentions, and administrators may revoke the public status of notes that break the rules.</li>
+<li><b>Profiles and posts:</b> only Jurnal Koneksi members who are signed in. People who are not signed in cannot read them, except for notes you yourself make public (see the next point).</li>
+<li><b>Public notes (optional, per note):</b> by default all your notes are private. If you make a note public, that note, your name, and your @username can be read by anyone through its link and can be indexed by search engines such as Google. Separately, you can tick a box so the note also appears on the public Explore page (jelajahi.html); without that tick, the note can only be read through its link. Notes that were already public before this feature existed do not appear in the list unless you tick the box yourself. You can make a note private again at any time; the link stops working immediately, but copies outside Jurnal Koneksi (screenshots, search engine caches) cannot be taken back by us. Public notes must not contain links, emails, phone numbers, or @mentions, and administrators may revoke the public status of notes that break the rules.</li>
 <li><b>Profile photo:</b> stored in storage that can be opened through a direct link. Anyone with the link can open the image without signing in. Do not upload photos you do not want to share openly.</li>
 <li><b>Follower and following lists:</b> can be seen by signed-in members, including who follows whom.</li>
 <li><b>Direct messages:</b> can only be read by the two people in the conversation.</li>
@@ -131,7 +131,7 @@ window.INFO_T = {
 <p>Please remember: anything you write in a post can be copied or screenshotted by other members, outside our control.</p>
 
 <h3>5. Third parties that help us</h3>
-<p>We use the following services to run Jurkon. They process data according to their function and are subject to their own policies:</p>
+<p>We use the following services to run Jurnal Koneksi. They process data according to their function and are subject to their own policies:</p>
 <ul>
 <li><b>Supabase</b>: database, authentication, and file storage (profile photos).</li>
 <li><b>GitHub Pages</b>: hosting of the site’s pages.</li>
@@ -140,11 +140,11 @@ window.INFO_T = {
 <li><b>Google</b>: only if you choose to sign in with Google.</li>
 <li><b>Cloudflare Turnstile</b>: an anti-bot security check on the sign in and sign up pages. While the check runs, your browser contacts Cloudflare’s servers.</li>
 </ul>
-<p>Some of these services may store data on servers outside Indonesia. By using Jurkon, you understand that your data may be processed abroad by these providers.</p>
+<p>Some of these services may store data on servers outside Indonesia. By using Jurnal Koneksi, you understand that your data may be processed abroad by these providers.</p>
 
 <h3>6. Data stored on your device</h3>
-<p>Jurkon does not use advertising cookies or trackers. To work, the app stores in your browser: your sign-in session, your display theme choice, your language choice, your feed choice (Public or Following), a temporary count of failed sign-in attempts (to slow down repeated password guessing), a temporary cache so pages load quickly and can open with a weak signal, and temporary markers for view counts and notifications. This data can be cleared through your browser settings or when you sign out.</p>
-<p>To understand where new visitors drop off, Jurkon counts common steps (opening the landing page, pressing the start button, opening Explore, opening the sign in page) as daily totals per language in our own database. These counts contain no IP address, device ID, cookie, or data that could point to a single person, use no third-party analytics service, and are not recorded if the browser sends a Do Not Track or Global Privacy Control signal.</p>
+<p>Jurnal Koneksi does not use advertising cookies or trackers. To work, the app stores in your browser: your sign-in session, your display theme choice, your language choice, your feed choice (Public or Following), a temporary count of failed sign-in attempts (to slow down repeated password guessing), a temporary cache so pages load quickly and can open with a weak signal, and temporary markers for view counts and notifications. This data can be cleared through your browser settings or when you sign out.</p>
+<p>To understand where new visitors drop off, Jurnal Koneksi counts common steps (opening the landing page, pressing the start button, opening Explore, opening the sign in page) as daily totals per language in our own database. These counts contain no IP address, device ID, cookie, or data that could point to a single person, use no third-party analytics service, and are not recorded if the browser sends a Do Not Track or Global Privacy Control signal.</p>
 
 <h3>7. How long data is kept and how to delete it</h3>
 <p>Data is kept while your account is active. You can delete a single post at any time. If you use <b>Delete account</b> in Settings, your profile, posts, likes, and the messages you sent are permanently deleted and cannot be recovered. Backup copies managed by the infrastructure provider may remain for a limited period before being deleted automatically. Reports needed to maintain security and legal compliance may be kept for as long as needed for those purposes.</p>
@@ -164,7 +164,7 @@ window.INFO_T = {
 <p>We use database-level access restrictions, encrypted connections (HTTPS), and rate limiting to protect your data. Even so, no system is completely immune. Use a strong, unique password, do not share it with anyone, and contact us right away if you suspect your account is being misused. If a data breach occurs that puts you at risk, we will notify you as required by applicable law.</p>
 
 <h3>10. Age of users</h3>
-<p>Jurkon is intended for users aged 17 or older. We do not knowingly collect data from children under that age. If you are a parent or guardian and know that your child has signed up, contact us so the account can be deleted.</p>
+<p>Jurnal Koneksi is intended for users aged 17 or older. We do not knowingly collect data from children under that age. If you are a parent or guardian and know that your child has signed up, contact us so the account can be deleted.</p>
 
 <h3>11. Changes to this policy</h3>
 <p>This policy may be updated. The date of the latest update is shown at the top of the page. For important changes, we will notify you through the app.</p>

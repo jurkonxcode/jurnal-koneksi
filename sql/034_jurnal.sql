@@ -1,5 +1,5 @@
 -- =====================================================================
--- JURKON 034: Jurnal (catatan pribadi, per catatan bisa dijadikan publik).
+-- JURNAL KONEKSI 034: Jurnal (catatan pribadi, per catatan bisa dijadikan publik).
 -- Jalankan SEKALI di Supabase: SQL Editor > New query > tempel semua > Run. Aman diulang.
 -- Jalankan SEBELUM mengunggah kode JS terbaru.
 -- Prasyarat: 002 (ada_blokir, ekspor_data), 004 (cek_konten), 019 (pembekuan), 020/021 (is_admin).

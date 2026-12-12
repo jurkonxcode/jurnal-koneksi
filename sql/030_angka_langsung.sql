@@ -1,5 +1,5 @@
 -- =====================================================================
--- JURKON 030: angka langsung pada kartu posting (suka, tidak suka, posting ulang + kutip, tayang).
+-- JURNAL KONEKSI 030: angka langsung pada kartu posting (suka, tidak suka, posting ulang + kutip, tayang).
 -- Dipanggil oleh js/ui.js (pasangAngkaLangsung) tiap beberapa detik untuk kartu yang sedang terlihat.
 -- Satu pemanggilan untuk sampai 100 posting; hanya angka, tanpa isi posting. Aman dijalankan ulang.
 -- Syarat: 010 (kolom posts.dilihat), 013 (dislikes, ada_blokir). Tanpa migrasi ini kartu tetap

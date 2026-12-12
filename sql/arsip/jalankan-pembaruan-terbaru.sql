@@ -1,5 +1,5 @@
 -- =====================================================================
--- JURKON - Pembaruan terbaru (jalankan SEKALI, urut dari atas)
+-- JURNAL KONEKSI - Pembaruan terbaru (jalankan SEKALI, urut dari atas)
 -- Supabase: SQL Editor > New query > tempel SELURUH isi file ini > Run.
 -- Isinya: perbaikan 007 (anti-spam) + 013 (dislike, kutip, posting ulang, perangkat)
 --         + 014 (notifikasi kutip & posting ulang). Aman dijalankan berulang.
@@ -7,7 +7,7 @@
 -- =====================================================================
 
 -- ########## 007_anti_spam.sql (diperbaiki) ##########
--- JURKON 007: anti-spam menyeluruh. Jalankan di Supabase SQL Editor. Aman dijalankan ulang.
+-- JURNAL KONEKSI 007: anti-spam menyeluruh. Jalankan di Supabase SQL Editor. Aman dijalankan ulang.
 -- Menambah/mengganti: batas laju posting, balasan, pesan, suka, ikuti; deteksi duplikat,
 -- tautan & mention berlebihan, karakter berulang; batas lebih ketat untuk akun baru (3 hari);
 -- batas ganti username sekali sehari.
@@ -173,7 +173,7 @@ create trigger batasi_username_trg before update on profiles
   for each row execute function batasi_username();
 
 -- ########## 013_perangkat_dislike_kutip.sql ##########
--- JURKON 013: penanda perangkat, dislike, kutip, dan posting ulang.
+-- JURNAL KONEKSI 013: penanda perangkat, dislike, kutip, dan posting ulang.
 -- Jalankan di Supabase: SQL Editor > New query > Run. Aman dijalankan berulang.
 -- Prasyarat: migrasi 002-012 sudah dijalankan.
 
@@ -352,7 +352,7 @@ grant execute on function toggle_ulang(uuid, text) to authenticated;
 grant execute on function statistik_posting(uuid[]) to authenticated;
 
 -- ########## 014_notifikasi_kutip_ulang.sql ##########
--- JURKON 014: notifikasi saat postinganmu dikutip atau diposting ulang.
+-- JURNAL KONEKSI 014: notifikasi saat postinganmu dikutip atau diposting ulang.
 -- Jalankan di Supabase: SQL Editor > New query > Run. Aman dijalankan berulang.
 -- Prasyarat: 005 (notifikasi) dan 013 (kutip & posting ulang) sudah dijalankan.
 -- Catatan: "tidak suka" SENGAJA tidak mengirim notifikasi, supaya siapa yang tidak suka tetap privat.

@@ -1,4 +1,4 @@
--- JURKON - Migrasi 002: privasi & keamanan (P0)
+-- JURNAL KONEKSI - Migrasi 002: privasi & keamanan (P0)
 -- Jalankan SEKALI di Supabase: SQL Editor > New query > tempel semua > Run.
 -- Aman diulang (memakai IF NOT EXISTS / OR REPLACE), tapi tidak perlu.
 -- JANGAN jalankan ulang schema.sql.
@@ -265,7 +265,7 @@ grant execute on function blokir(uuid) to authenticated;
 
 -- =====================================================================
 -- LANGKAH MANUAL SETELAH MIGRASI (jangan dijalankan bersamaan):
--- Jadikan dirimu admin (ganti email dengan email akun Jurkon-mu):
+-- Jadikan dirimu admin (ganti email dengan email akun Jurnal Koneksi-mu):
 --   insert into admins (user_id)
 --   select id from auth.users where email = 'EMAIL-KAMU@contoh.com';
 -- =====================================================================

@@ -1,4 +1,4 @@
--- JURKON 013: penanda perangkat, dislike, kutip, dan posting ulang.
+-- JURNAL KONEKSI 013: penanda perangkat, dislike, kutip, dan posting ulang.
 -- Jalankan di Supabase: SQL Editor > New query > Run. Aman dijalankan berulang.
 -- Prasyarat: migrasi 002-012 sudah dijalankan.
 

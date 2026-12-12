@@ -1,4 +1,4 @@
-# Masuk dengan username (Jurkon)
+# Masuk dengan username (Jurnal Koneksi)
 
 Kolom masuk menerima **username atau email**. Tanpa "@" dianggap username.
 

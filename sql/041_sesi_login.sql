@@ -1,4 +1,4 @@
--- JURKON 041: riwayat sesi login (lokasi, perangkat, provider) + keluar dari perangkat lain.
+-- JURNAL KONEKSI 041: riwayat sesi login (lokasi, perangkat, provider) + keluar dari perangkat lain.
 --
 -- Cara kerja:
 --   * Edge Function `catat-sesi` (supabase/functions/catat-sesi) membaca IP asli dari header permintaan,

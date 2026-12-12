@@ -1,4 +1,4 @@
--- JURKON - Migrasi 003: daftar posting & profil dalam SATU panggilan (lebih cepat)
+-- JURNAL KONEKSI - Migrasi 003: daftar posting & profil dalam SATU panggilan (lebih cepat)
 -- Jalankan SEKALI di Supabase: SQL Editor > New query > tempel semua > Run.
 -- Aman diulang (CREATE OR REPLACE). Tidak mengubah tabel, data, atau kebijakan RLS.
 -- Aplikasi tetap berjalan tanpa migrasi ini (memakai cara lama yang lebih lambat).

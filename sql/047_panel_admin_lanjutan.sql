@@ -1,4 +1,4 @@
--- JURKON 047: panel admin lanjutan.
+-- JURNAL KONEKSI 047: panel admin lanjutan.
 -- Jalankan di Supabase SQL Editor SETELAH 020, 021, 023, 024, 027 dan 035. Aman dijalankan ulang.
 --
 -- Isi:

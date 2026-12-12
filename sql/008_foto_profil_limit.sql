@@ -1,4 +1,4 @@
--- JURKON 008: foto profil + batas ubah profil per bulan.
+-- JURNAL KONEKSI 008: foto profil + batas ubah profil per bulan.
 -- Jalankan SEKALI di Supabase: SQL Editor > New query > tempel semua > Run. Aman dijalankan ulang.
 -- Jalankan SEBELUM mengunggah kode JS terbaru ke GitHub.
 --

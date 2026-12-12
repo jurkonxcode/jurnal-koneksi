@@ -382,7 +382,7 @@ document.addEventListener('click', async e => {
     } catch (err) {}
   }
   const el = post.querySelector('.nama');
-  const nama = (el && el.textContent.trim()) || 'Jurkon';
+  const nama = (el && el.textContent.trim()) || 'Jurnal Koneksi';
   if (navigator.share) {
     try { await navigator.share({ title: t('pc.bagikanJudul', { nama }), url }); return; }
     catch (err) { if (err && err.name === 'AbortError') return; }

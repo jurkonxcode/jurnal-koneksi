@@ -1,4 +1,4 @@
-/* Pusat Kendali Jurkon. Berdiri sendiri (tidak memakai style.css). Tema: otomatis / terang / gelap. */
+/* Pusat Kendali Jurnal Koneksi. Berdiri sendiri (tidak memakai style.css). Tema: otomatis / terang / gelap. */
 :root{
   color-scheme:light;
   --bg:#f4f5f7;--panel:#fff;--panel-2:#f8f9fb;--garis:#e4e7ec;--garis-2:#d0d5dd;
@@ -286,7 +286,7 @@ a.stat:hover{border-color:var(--garis-2);box-shadow:var(--bayang-2);transform:tr
 .dlg .dlg-label{display:block;font-size:13px;font-weight:600;color:var(--redup);margin:2px 0 6px}
 .dlg select{margin-bottom:12px}
 
-/* ===== IKON JURKON 2 (ikon admin) =====
+/* ===== IKON JURNAL KONEKSI 2 (ikon admin) =====
    Sprite dipakai lewat <use>, jadi isian bidang .dl dikendalikan variabel --dl dari tautan menu. */
 svg .sp{fill:currentColor;stroke:none}
 svg .dl{fill:var(--dl,none);fill-opacity:.16}

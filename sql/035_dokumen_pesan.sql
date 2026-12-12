@@ -1,4 +1,4 @@
--- JURKON 035: kirim DOKUMEN di chat (maks 5 MB). Sama seperti foto & pesan suara (017): bucket privat,
+-- JURNAL KONEKSI 035: kirim DOKUMEN di chat (maks 5 MB). Sama seperti foto & pesan suara (017): bucket privat,
 -- hanya bisa dibuka 10 menit sejak dikirim, lalu berkasnya dibuang oleh Edge Function terjadwal.
 -- Penerima bisa menyimpannya ke perangkat sendiri (tombol Simpan) selama 10 menit itu.
 -- Jalankan SEKALI di Supabase: SQL Editor > New query > tempel semua > Run. Aman diulang.

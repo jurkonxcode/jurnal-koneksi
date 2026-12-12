@@ -1,4 +1,4 @@
--- JURKON - Migrasi 005: notifikasi (suka, balasan, pengikut baru, pesan baru)
+-- JURNAL KONEKSI - Migrasi 005: notifikasi (suka, balasan, pengikut baru, pesan baru)
 -- Jalankan di Supabase: SQL Editor > New query > tempel semua > Run.
 -- Aman diulang (IF NOT EXISTS / OR REPLACE / DROP ... IF EXISTS). Jangan ubah schema.sql.
 -- Syarat: migrasi 002 (fungsi ada_blokir) sudah dijalankan.

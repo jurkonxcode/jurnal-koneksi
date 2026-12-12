@@ -1,4 +1,4 @@
--- JURKON 044: onboarding pengguna baru, tautan undangan, dan statistik pendaftaran/retensi (tanpa pelacak).
+-- JURNAL KONEKSI 044: onboarding pengguna baru, tautan undangan, dan statistik pendaftaran/retensi (tanpa pelacak).
 --
 -- Isi:
 --   A. undangan            : siapa mengundang siapa (satu baris per orang yang diundang; tanpa kebijakan RLS).

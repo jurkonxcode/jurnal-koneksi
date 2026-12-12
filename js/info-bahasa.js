@@ -21,7 +21,7 @@
 
   var h1 = document.querySelector('.header h1');
   if (h1) h1.textContent = d.h1;
-  document.title = d.h1 + ' · Jurkon';
+  document.title = d.h1 + ' · Jurnal Koneksi';
   var meta = document.querySelector('meta[name="description"]');
   if (meta && d.desc) meta.setAttribute('content', d.desc);
 })();

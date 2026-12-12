@@ -1,4 +1,4 @@
--- JURKON 040: username lebih aman.
+-- JURNAL KONEKSI 040: username lebih aman.
 -- Jalankan SEKALI di Supabase: SQL Editor > New query > tempel semua > Run. Aman dijalankan ulang.
 -- Jalankan SEBELUM mengunggah kode JS terbaru ke GitHub (setelah 002, 007, 009, 019).
 --

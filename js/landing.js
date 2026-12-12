@@ -1,4 +1,4 @@
-// Landing page Jurkon. Teks, pengumuman, angka, dan status pendaftaran diambil dari Supabase
+// Landing page Jurnal Koneksi. Teks, pengumuman, angka, dan status pendaftaran diambil dari Supabase
 // lewat landing_publik() (sql/020_panel_admin.sql), yang dibuka untuk pengunjung tanpa login.
 // Bila migrasi belum dijalankan atau jaringan gagal, halaman tetap tampil dengan teks bawaan.
 (async () => {
@@ -35,7 +35,7 @@
   set('brand_nama', hasil.brand_nama);
   set('hero_judul', hasil.hero_judul);
   set('hero_sub', hasil.hero_sub);
-  if (asli && hasil.hero_judul) document.title = (hasil.brand_nama || 'Jurkon') + ' · ' + hasil.hero_judul;
+  if (asli && hasil.hero_judul) document.title = (hasil.brand_nama || 'Jurnal Koneksi') + ' · ' + hasil.hero_judul;
 
   if (hasil.pengumuman) { const el = $('#pengumuman'); el.textContent = hasil.pengumuman; if (!asli) el.lang = 'id'; el.hidden = false; }
 
@@ -82,7 +82,7 @@
     const tk = (window.LP_TEKS || {})[document.body.dataset.bahasa || 'id'] || (window.LP_TEKS || {}).id || {};
     const s = (k, d) => tk[k] || d;
     const url = tk.url || 'https://jurkon.my.id/landing';
-    const teks = s('shareTeks', 'Aku nemu Jurkon, sosmed buatan orang Indonesia. Nulisnya cuma 250 karakter, feed ada ujungnya, dan bisa titip catatan buat diri sendiri setahun lagi.');
+    const teks = s('shareTeks', 'Aku nemu Jurnal Koneksi, sosmed buatan orang Indonesia. Nulisnya cuma 250 karakter, feed ada ujungnya, dan bisa titip catatan buat diri sendiri setahun lagi.');
     const e = encodeURIComponent;
     const set = (id, href) => { const a = q(id); if (a) a.href = href; };
     set('bagiWa', 'https://wa.me/?text=' + e(teks + ' ' + url));
@@ -91,7 +91,7 @@
     const info = q('bagiInfo'), salin = q('bagiSalin');
     if (salin) salin.addEventListener('click', async () => {
       try {
-        if (navigator.share) { await navigator.share({ title: s('shareJudul', 'Jurkon'), text: teks, url }); return; }
+        if (navigator.share) { await navigator.share({ title: s('shareJudul', 'Jurnal Koneksi'), text: teks, url }); return; }
         await navigator.clipboard.writeText(url);
         info.textContent = s('disalin', 'Tautan disalin. Tinggal tempel ke temanmu.');
       } catch (err) {

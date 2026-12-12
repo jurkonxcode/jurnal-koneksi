@@ -22,7 +22,7 @@
     `<a href="${h}" data-k="${k}" class="${aktif === k ? 'aktif' : ''}" aria-label="${esc(n)}" title="${esc(n)}"${aktif === k ? ' aria-current="page"' : ''}>${ikon[k]}${esc(n)}${k === 'notifikasi' || k === 'pesan' ? '<span class="lencana" hidden></span>' : ''}</a>`).join('') +
     `<a href="post" class="nav-tulis" aria-label="${esc(t('nav.tulis'))}" title="${esc(t('nav.tulis'))}">${ikon.tulis}${esc(t('nav.tulis'))}</a>`;
   // Merek di menu samping (hanya tampil di layar lebar, lewat CSS)
-  nav.insertAdjacentHTML('afterbegin', '<a href="/" class="nav-merek" aria-label="Jurkon" title="Jurkon"><img class="logo-terang" src="assets/logo-header.webp" alt="" width="136" height="46" decoding="async"><img class="logo-gelap" src="assets/logo-header-gelap.webp" alt="" width="136" height="46" decoding="async"></a>');
+  nav.insertAdjacentHTML('afterbegin', '<a href="/" class="nav-merek" aria-label="Jurnal Koneksi" title="Jurnal Koneksi"><img class="logo-terang" src="assets/logo-header.webp" alt="" width="136" height="46" decoding="async"><img class="logo-gelap" src="assets/logo-header-gelap.webp" alt="" width="136" height="46" decoding="async"></a>');
   document.body.appendChild(nav);
   // >>> lonceng-header >>>
   // Lonceng Notifikasi di header (HP). Di layar lebar disembunyikan CSS (menu samping dan panel kanan sudah memuatnya).
@@ -60,7 +60,7 @@
         <li><a href="post">${esc(t('panel.tulisBaru'))}</a></li>
         <li><a href="explore">${esc(t('panel.cari'))}</a></li>
         <li><a href="aturan">${esc(t('panel.aturan'))}</a></li></ul></section>
-      <footer class="panel-kaki"><a href="tentang">${esc(t('set.tentang'))}</a><a href="pusat-bantuan">${esc(t('set.bantuan'))}</a><a href="kebijakan-privasi">${esc(t('set.privasi'))}</a><a href="ketentuan-layanan">${esc(t('set.ketentuan'))}</a><span>© 2026 Jurkon</span></footer>`;
+      <footer class="panel-kaki"><a href="tentang">${esc(t('set.tentang'))}</a><a href="pusat-bantuan">${esc(t('set.bantuan'))}</a><a href="kebijakan-privasi">${esc(t('set.privasi'))}</a><a href="ketentuan-layanan">${esc(t('set.ketentuan'))}</a><span>© 2026 Jurnal Koneksi</span></footer>`;
     document.body.appendChild(p);
   }
 

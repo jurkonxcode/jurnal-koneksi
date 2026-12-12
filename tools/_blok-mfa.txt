@@ -33,7 +33,7 @@
       // buang pendaftaran setengah jadi dari percobaan sebelumnya supaya tidak menumpuk
       const { tertunda } = await mfaDaftar();
       for (const f of tertunda) await db.auth.mfa.unenroll({ factorId: f.id });
-      const { data, error } = await db.auth.mfa.enroll({ factorType: 'totp', issuer: 'Jurkon Admin', friendlyName: 'Admin ' + new Date().toISOString().slice(0, 19) });
+      const { data, error } = await db.auth.mfa.enroll({ factorType: 'totp', issuer: 'Jurnal Koneksi Admin', friendlyName: 'Admin ' + new Date().toISOString().slice(0, 19) });
       if (error) throw new Error(error.message);
       mfaProses = data.id;
       mfaRahasia = (data.totp && data.totp.secret) || '';

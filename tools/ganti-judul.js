@@ -1,9 +1,9 @@
 // Mengganti <title> index.html dan landing.html, dan menambah favicon 192px (untuk ikon di hasil Google).
-// index.html: atribut data-i-doc dibuang supaya JS tidak menimpa judul dengan "Beranda · Jurkon" (Googlebot menjalankan JS).
+// index.html: atribut data-i-doc dibuang supaya JS tidak menimpa judul dengan "Beranda · Jurnal Koneksi" (Googlebot menjalankan JS).
 // Idempoten dan semua-atau-tidak-sama-sekali. Pakai: node tools/ganti-judul.js
 const fs = require('fs'), path = require('path');
 const akar = path.join(__dirname, '..');
-const JUDUL = 'Jurkon (Jurnal Koneksi) - tempat nulis catatan dan pengingat dirimu';
+const JUDUL = 'Jurnal Koneksi (Jurnal Koneksi) - tempat nulis catatan dan pengingat dirimu';
 const IKON = '<link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">';
 const IKON32 = '<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">';
 // [berkas, pola judul lama]

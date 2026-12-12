@@ -1,4 +1,4 @@
-# robots.txt Jurkon. Bersifat himbauan: bot nakal bisa mengabaikannya (pemblokiran sungguhan butuh aturan di server/CDN).
+# robots.txt Jurnal Koneksi. Bersifat himbauan: bot nakal bisa mengabaikannya (pemblokiran sungguhan butuh aturan di server/CDN).
 # Catatan: grup User-agent khusus MENGGANTIKAN grup '*', jadi Disallow diulang di tiap grup.
 
 # 1) Mesin pencari dan asisten AI yang mencari lalu menautkan sumber: DIIZINKAN (tampil di Google, Bing, ChatGPT Search, Perplexity, Claude, dll.)

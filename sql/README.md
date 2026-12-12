@@ -1,4 +1,4 @@
-# Migrasi SQL Jurkon
+# Migrasi SQL Jurnal Koneksi
 
 Semua berkas dijalankan di Supabase: **SQL Editor > New query > tempel isi berkas > Run**.
 Aturan emas: **jalankan SQL dulu, baru unggah kode JS terbaru** ke GitHub.

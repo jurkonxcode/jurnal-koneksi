@@ -26,7 +26,7 @@
   function tampilAjakan() {
     rapikan();
     const judul = u ? t('pp.privatJudul', { u: u }) : t('pp.judulUmum');
-    document.title = judul + ' · Jurkon';
+    document.title = judul + ' · Jurnal Koneksi';
     atas.innerHTML = '<div class="profil-atas pp-ajakan"><h2>' + esc(judul) + '</h2>' +
       '<p class="bio">' + esc(t('pp.privatIsi')) + '</p>' +
       '<div class="tombol"><a class="btn utama" href="daftar">' + esc(t('pp.gabung')) + '</a>' +

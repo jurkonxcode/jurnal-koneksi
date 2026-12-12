@@ -1,4 +1,4 @@
--- JURKON 009: akun resmi (lencana centang biru) + pencadangan username.
+-- JURNAL KONEKSI 009: akun resmi (lencana centang biru) + pencadangan username.
 -- Jalankan SEKALI di Supabase: SQL Editor > New query > tempel semua > Run. Aman dijalankan ulang.
 -- Jalankan SEBELUM mengunggah kode JS terbaru ke GitHub.
 --

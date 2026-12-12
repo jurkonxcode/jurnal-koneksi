@@ -1859,7 +1859,7 @@ a.pi-link:focus-visible,.pi-tambah:focus-visible{outline:2px solid var(--aksen);
 :root[data-theme=awan] .profil-panel .pp-btn{background:var(--a-kaca);border:1px solid var(--a-tepi);
   -webkit-backdrop-filter:blur(14px) saturate(170%);backdrop-filter:blur(14px) saturate(170%);box-shadow:var(--a-kilau),0 2px 8px rgba(0,0,0,.35)}
 
-/* ===== IKON JURKON "Simpul Halaman" =====
+/* ===== IKON JURNAL KONEKSI "Simpul Halaman" =====
    Satu simpul (titik) per ikon = koneksi; bidang .dl terisi lembut saat aktif. */
 svg .sp{fill:currentColor;stroke:none}
 svg .dl{fill:none}
@@ -1874,7 +1874,7 @@ svg .dl{fill:none}
   .nav a:hover svg .sp,.nav a.aktif svg .sp{transform:scale(1.25)}
 }
 
-/* ===== IKON JURKON 2 (Pengaturan, Brankas, Penerjemah, kalender) =====
+/* ===== IKON JURNAL KONEKSI 2 (Pengaturan, Brankas, Penerjemah, kalender) =====
    Ikon yang garisnya berwarna aksen perlu simpul berwarna aksen juga (fill tidak ikut stroke). */
 .set-baris .ik svg,.set-ikon{stroke-width:1.8}
 .set-baris .ik svg .sp,.set-ikon .sp,.ss-ikon .sp{fill:var(--aksen)}

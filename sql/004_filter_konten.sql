@@ -1,4 +1,4 @@
--- JURKON - Migrasi 004: filter konten terlarang (sisi database)
+-- JURNAL KONEKSI - Migrasi 004: filter konten terlarang (sisi database)
 -- DIBUAT OTOMATIS oleh tools/buat-filter-sql.js dari js/filter-data.js. Jangan diubah manual;
 -- ubah daftarnya di js/filter-data.js lalu buat ulang file ini.
 -- Jalankan di Supabase: SQL Editor > New query > tempel semua > Run. Aman diulang.

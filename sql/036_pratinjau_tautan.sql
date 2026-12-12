@@ -1,4 +1,4 @@
--- JURKON 036: pratinjau tautan untuk SEMUA catatan yang dibagikan (bukan hanya catatan publik).
+-- JURNAL KONEKSI 036: pratinjau tautan untuk SEMUA catatan yang dibagikan (bukan hanya catatan publik).
 -- Dipakai Worker Cloudflare untuk membuat kartu pratinjau (judul + cuplikan) di WhatsApp, X, Facebook, dll.
 -- Jalankan SEKALI di Supabase: SQL Editor > New query > tempel semua > Run. Aman diulang.
 -- Prasyarat: migrasi 027 (kolom publik_dikunci) dan 024 (terbuka_pada) sudah dijalankan.

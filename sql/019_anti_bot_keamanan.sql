@@ -1,4 +1,4 @@
--- JURKON 019: pengerasan keamanan & anti-bot di sisi database.
+-- JURNAL KONEKSI 019: pengerasan keamanan & anti-bot di sisi database.
 -- Jalankan di Supabase SQL Editor (setelah 002-018). Aman dijalankan ulang.
 -- Jalankan SEBELUM mengunggah kode terbaru ke GitHub.
 --

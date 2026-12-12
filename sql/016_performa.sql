@@ -1,4 +1,4 @@
--- JURKON 016: indeks performa (feed, balasan, profil, pengikut, pencarian)
+-- JURNAL KONEKSI 016: indeks performa (feed, balasan, profil, pengikut, pencarian)
 -- Jalankan SEKALI di Supabase: SQL Editor > New query > tempel semua > Run. Aman diulang.
 -- Hanya menambah indeks: tidak mengubah tabel, data, fungsi, atau kebijakan RLS.
 -- Boleh dijalankan sebelum atau sesudah mengunggah kode terbaru ke GitHub.

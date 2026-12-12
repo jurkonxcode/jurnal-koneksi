@@ -1,4 +1,4 @@
--- JURKON 020: panel admin lengkap + pengaturan landing page.
+-- JURNAL KONEKSI 020: panel admin lengkap + pengaturan landing page.
 -- Jalankan di Supabase SQL Editor SETELAH 002-019 (butuh is_admin, bekukan_akun, sorot_posting,
 -- kolom posts.dilihat dan posts.disorot). Aman dijalankan ulang.
 --
@@ -26,7 +26,7 @@ alter table pengaturan_situs enable row level security;
 revoke all on pengaturan_situs from anon, authenticated;
 
 insert into pengaturan_situs (kunci, nilai) values
-  ('brand_nama',        'Jurkon'),
+  ('brand_nama',        'Jurnal Koneksi'),
   ('hero_judul',        'Catatan singkat, koneksi yang tenang.'),
   ('hero_sub',          'Media sosial berbahasa Indonesia dengan batas 250 karakter. Tulis yang penting, baca yang berarti, tanpa keramaian.'),
   ('pengumuman_aktif',  '0'),

@@ -2,14 +2,14 @@
 // Sebaiknya dibaca penutur asli Jawa sebelum dianggap final.
 window.INFO_T = {
   navAria: 'Kaca informasi',
-  nav: ['Kabijakan Privasi', 'Katentuan Layanan', 'Aturan', 'Pusat Bantuan', 'Bab Jurkon'],
+  nav: ['Kabijakan Privasi', 'Katentuan Layanan', 'Aturan', 'Pusat Bantuan', 'Bab Jurnal Koneksi'],
   catatan: 'Yen terjemahan iki beda karo versi Basa Indonesia, sing dianggo versi Basa Indonesia.',
 
   tentang: {
-    h1: 'Bab Jurkon',
+    h1: 'Bab Jurnal Koneksi',
     desc: 'Media sosial gawéan wong Indonesia. Nulis mung 250 aksara, feed-é ana pungkasané, lan sampeyan bisa nitipaké cathetan kanggo awaké dhéwé setaun maneh.',
     html: `
-<p><b>Jurnal Koneksi</b> (Jurkon) iku media sosial minimalis, papan kanggo nulis cathetan cekak lan nyambung karo wong liya tanpa rame sing kabèh.</p>
+<p><b>Jurnal Koneksi</b> (Jurnal Koneksi) iku media sosial minimalis, papan kanggo nulis cathetan cekak lan nyambung karo wong liya tanpa rame sing kabèh.</p>
 
 <h3>Sing dicekel</h3>
 <ul>
@@ -20,7 +20,7 @@ window.INFO_T = {
 </ul>
 
 <h3>Cara kerjané</h3>
-<p>Jurkon digawé nganggo HTML, CSS, lan JavaScript biasa, nganggo Supabase kanggo basis dhata lan autentikasi, lan dihosting ing GitHub Pages. Sampeyan bisa masang ing layar utama ponsel kaya aplikasi.</p>
+<p>Jurnal Koneksi digawé nganggo HTML, CSS, lan JavaScript biasa, nganggo Supabase kanggo basis dhata lan autentikasi, lan dihosting ing GitHub Pages. Sampeyan bisa masang ing layar utama ponsel kaya aplikasi.</p>
 
 <h3>Kaca penting</h3>
 <ul>
@@ -41,7 +41,7 @@ window.INFO_T = {
     html: `
 <h3>Aturan panggunaan</h3>
 <p>Dilarang: spam, panipuan, ujaran sengit, pelecehan, konten diwasa, ancaman, lan nyebar dhata pribadi wong liya. Kiriman lan akun sing nerak bisa dibusak. Sampeyan bisa nglaporaké kiriman lan mblokir pangguna liya kapan waé.</p>
-<p>Jurkon mriksa tulisan sadurungé dikirim supaya tetep kepenak lan cocog karo hukum sing lumaku ing Indonesia:</p>
+<p>Jurnal Koneksi mriksa tulisan sadurungé dikirim supaya tetep kepenak lan cocog karo hukum sing lumaku ing Indonesia:</p>
 <ul>
 <li><b>Ora bisa dikirim:</b> promosi judhi (judhi online, togel, slot), konten diwasa lan tembung vulgar seksual, dodolan narkoba, tawaran panipuan utawa dodolan dhata pribadi, ancaman marang wong liya, ujaran sengit marang suku, agama, ras, utawa golongan, uga nomer KTP/NIK.</li>
 <li><b>Diparingi pènget:</b> tembung kasar lan nomer telpon. Sampeyan bisa nglembutaké tulisan utawa tetep ngirim, nanging kiriman sing dilaporaké isih bisa dipriksa lan dibusak.</li>
@@ -52,7 +52,7 @@ window.INFO_T = {
 <p>Kita nyimpen email, profil, kiriman, seneng, daftar tutut, lan pesen sampeyan kanggo mbukak layanan. Dhata ora didol. Email ora ditampilaké marang pangguna liya. Profil lan kiriman mung bisa dideleng anggota sing wis mlebu. Pesen langsung mung bisa diwaca wong loro sing ana ing obrolan. Katrangan lengkap ana ing <a href="kebijakan-privasi" style="text-decoration:underline">Kabijakan privasi</a>.</p>
 <h3>Dhata lan akun sampeyan</h3>
 <p>Ing kaca Profil sampeyan bisa ngunduh dhata lan mbusak akun. Mbusak akun mbusak profil, kiriman, seneng, lan pesen sing sampeyan kirim kanthi permanen.</p>
-<p style="margin-top:16px">Luwih lengkap: <a href="kebijakan-privasi" style="text-decoration:underline">Kabijakan privasi</a> · <a href="ketentuan-layanan" style="text-decoration:underline">Katentuan layanan</a> · <a href="pusat-bantuan" style="text-decoration:underline">Pusat bantuan</a> · <a href="tentang" style="text-decoration:underline">Bab Jurkon</a></p>
+<p style="margin-top:16px">Luwih lengkap: <a href="kebijakan-privasi" style="text-decoration:underline">Kabijakan privasi</a> · <a href="ketentuan-layanan" style="text-decoration:underline">Katentuan layanan</a> · <a href="pusat-bantuan" style="text-decoration:underline">Pusat bantuan</a> · <a href="tentang" style="text-decoration:underline">Bab Jurnal Koneksi</a></p>
 <p style="margin-top:16px">Kontak: <span class="kontak-mail"></span></p>`
   },
 
@@ -66,9 +66,9 @@ window.INFO_T = {
 <details class="faq"><summary>Aku lali tembung sandhi.</summary><div><p>Ing kaca Mlebu, pilih <b>Lali tembung sandhi</b>, lebokna email sampeyan, banjur tututi tautan sing dikirim menyang email kuwi. Priksa folder spam yen durung teka sajroning sawetara menit.</p></div></details>
 <details class="faq"><summary>Kepriyé carané ngganti email?</summary><div><p>Bukak Profil, ketok ikon gir (Pengaturan), isènana <b>Email anyar</b>, banjur ketok <b>Ganti email</b>. Tautan konfirmasi dikirim menyang email anyar (lan bisa uga menyang email lawas). Email anyar mung lumaku sawisé tautané diklik.</p></div></details>
 <details class="faq"><summary>Yagéné aku ora bisa ngganti jeneng, username, utawa foto?</summary><div><p>Panggantèn diwatesi saben sasi supaya akun ora dianggo nyamar utawa nipu. Watesé direset saben tanggal 1, lan sisa jatah sampeyan katon ing layar Owahi profil. Username uga mung bisa diganti sepisan saben dina.</p></div></details>
-<details class="faq"><summary>Apa tegesé centhang biru lan emas?</summary><div><p>Centhang biru tegesé akun wis dipriksa lan diverifikasi tim Jurkon. Centhang emas tegesé akun resmi sing diurus langsung tim Jurkon. Tahan suwé ing centhangé kanggo ndeleng katerangané.</p></div></details>
+<details class="faq"><summary>Apa tegesé centhang biru lan emas?</summary><div><p>Centhang biru tegesé akun wis dipriksa lan diverifikasi tim Jurnal Koneksi. Centhang emas tegesé akun resmi sing diurus langsung tim Jurnal Koneksi. Tahan suwé ing centhangé kanggo ndeleng katerangané.</p></div></details>
 <h3>Nulis lan interaksi</h3>
-<details class="faq"><summary>Yagéné tulisanku ditolak utawa diparingi pènget?</summary><div><p>Jurkon mriksa tulisan sadurungé dikirim. Konten kaya promosi judhi, konten diwasa, panipuan, ancaman, ujaran sengit, lan nomer KTP/NIK ora bisa dikirim, déné tembung kasar lan nomer telpon mung diparingi pènget. Pamriksan otomatis bisa kleru, dadi coba owahana tembungé sithik. Katrangan rincié ana ing kaca <a href="aturan">Aturan</a>.</p></div></details>
+<details class="faq"><summary>Yagéné tulisanku ditolak utawa diparingi pènget?</summary><div><p>Jurnal Koneksi mriksa tulisan sadurungé dikirim. Konten kaya promosi judhi, konten diwasa, panipuan, ancaman, ujaran sengit, lan nomer KTP/NIK ora bisa dikirim, déné tembung kasar lan nomer telpon mung diparingi pènget. Pamriksan otomatis bisa kleru, dadi coba owahana tembungé sithik. Katrangan rincié ana ing kaca <a href="aturan">Aturan</a>.</p></div></details>
 <details class="faq"><summary>Yagéné muncul pesen “Kecepetan” utawa “Watesan saben dina wis tutug”?</summary><div><p>Ana watesan cacahé kiriman, wangsulan, pesen, lan seneng kanggo nyegah spam. Akun sing isih anyar (kira-kira 3 dina kapisan) entuk watesan sing luwih ketat. Antosana sedhela utawa coba maneh sesuk.</p></div></details>
 <details class="faq"><summary>Kepriyé carané mbusak kirimanku?</summary><div><p>Ketok ikon tong sampah ing kiriman duwèk sampeyan, banjur konfirmasi. Kiriman sing wis dibusak ora bisa dibalèkaké.</p></div></details>
 <details class="faq"><summary>Apa iku cacah “dideleng”?</summary><div><p>Cacahé wong beda sing wis ndeleng sawijining kiriman. Siji wong diétung sepisan, lan kiriman duwèk sampeyan dhéwé ora diétung.</p></div></details>
@@ -81,7 +81,7 @@ window.INFO_T = {
 <details class="faq"><summary>Kepriyé carané mbusak akun?</summary><div><p>Bukak Pengaturan banjur pilih <b>Busak akun</b>. Sampeyan kudu ngetik HAPUS kanggo konfirmasi. Pambusakan iku permanen: profil, kiriman, seneng, lan pesen sing sampeyan kirim melu kebusak lan ora bisa dipulihaké. Luwih apik unduh dhata sampeyan dhisik.</p></div></details>
 <h3>Tampilan</h3>
 <details class="faq"><summary>Kepriyé carané ngganti tema?</summary><div><p>Ing Pengaturan ana telung pilihan tema: Kertas, Padhang, lan Peteng.</p></div></details>
-<details class="faq"><summary>Apa Jurkon bisa dipasang kaya aplikasi?</summary><div><p>Bisa. Ing pangolah ramban ponsel, bukak menu banjur pilih <b>Tambahaké menyang layar utama</b> utawa <b>Instal aplikasi</b>.</p></div></details>
+<details class="faq"><summary>Apa Jurnal Koneksi bisa dipasang kaya aplikasi?</summary><div><p>Bisa. Ing pangolah ramban ponsel, bukak menu banjur pilih <b>Tambahaké menyang layar utama</b> utawa <b>Instal aplikasi</b>.</p></div></details>
 <h3>Isih butuh bantuan?</h3>
 <p>Tulisen marang <span class="kontak-mail"></span>. Sertakna username lan jlentrehna masalahé (tangkepan layar mbiyantu). Aja nate ngirim tembung sandhi.</p>`
   },
@@ -93,12 +93,12 @@ window.INFO_T = {
     html: `
 <p class="tgl">Pungkasan dianyarake: 1 November 2026</p>
 
-<p>Kabijakan iki njlèntrèhaké dhata apa sing diklumpukaké Jurnal Koneksi (“Jurkon”, “kita”), kanggo apa dienggo, sapa sing bisa ndeleng, lan apa sing bisa sampeyan lakoni marang dhata sampeyan. Kita nulis sing cekak lan cetha sabisa-bisa.</p>
+<p>Kabijakan iki njlèntrèhaké dhata apa sing diklumpukaké Jurnal Koneksi (“Jurnal Koneksi”, “kita”), kanggo apa dienggo, sapa sing bisa ndeleng, lan apa sing bisa sampeyan lakoni marang dhata sampeyan. Kita nulis sing cekak lan cetha sabisa-bisa.</p>
 
 <h3>1. Ringkesané</h3>
 <ul>
 <li>Kita mung nyimpen dhata sing dibutuhaké kanggo mbukak layanan.</li>
-<li>Dhata sampeyan <b>ora didol</b>, lan Jurkon <b>ora nampilaké iklan</b> uga ora nganggo pelacak iklan utawa piranti analitik pihak katelu.</li>
+<li>Dhata sampeyan <b>ora didol</b>, lan Jurnal Koneksi <b>ora nampilaké iklan</b> uga ora nganggo pelacak iklan utawa piranti analitik pihak katelu.</li>
 <li>Email lan pesen langsung ora ditampilaké marang pangguna liya.</li>
 <li>Sampeyan bisa ngunduh kabèh dhata sampeyan lan mbusak akun kapan waé saka Pengaturan ing kaca Profil.</li>
 </ul>
@@ -121,8 +121,8 @@ window.INFO_T = {
 
 <h3>4. Sapa sing bisa ndeleng apa</h3>
 <ul>
-<li><b>Profil lan kiriman:</b> mung anggota Jurkon sing wis mlebu. Wong sing durung mlebu ora bisa maca, kajaba cathetan sing sampeyan dhéwé dadèkaké umum (deleng poin sakbanjuré).</li>
-<li><b>Cathetan umum (pilihan, saben cathetan):</b> kanthi baku kabèh cathetan sampeyan iku pribadi. Yen sampeyan nglakokaké sawijining cathetan dadi umum, cathetan kuwi, jeneng sampeyan, lan @username sampeyan bisa diwaca sapa waé liwat tautané lan bisa diindeks mesin panelusur kaya Google. Kanthi kapisah, sampeyan bisa menehi centhang supaya cathetan kuwi uga muncul ing kaca Jelajahi umum (jelajahi.html); tanpa centhang kuwi, cathetan mung bisa diwaca liwat tautané. Cathetan sing wis umum sadurungé fitur iki ana ora muncul ing daftar kajaba sampeyan menehi centhang dhéwé. Sampeyan bisa mbalèkaké dadi pribadi kapan waé; tautané langsung ora mlaku, nanging salinan ing njaba Jurkon (tangkepan layar, cache mesin panelusur) ora bisa kita tarik maneh. Cathetan umum ora olèh ngemot tautan, email, nomer telpon, utawa sebutan @pangguna, lan pangurus bisa nyabut status umum cathetan sing nerak aturan.</li>
+<li><b>Profil lan kiriman:</b> mung anggota Jurnal Koneksi sing wis mlebu. Wong sing durung mlebu ora bisa maca, kajaba cathetan sing sampeyan dhéwé dadèkaké umum (deleng poin sakbanjuré).</li>
+<li><b>Cathetan umum (pilihan, saben cathetan):</b> kanthi baku kabèh cathetan sampeyan iku pribadi. Yen sampeyan nglakokaké sawijining cathetan dadi umum, cathetan kuwi, jeneng sampeyan, lan @username sampeyan bisa diwaca sapa waé liwat tautané lan bisa diindeks mesin panelusur kaya Google. Kanthi kapisah, sampeyan bisa menehi centhang supaya cathetan kuwi uga muncul ing kaca Jelajahi umum (jelajahi.html); tanpa centhang kuwi, cathetan mung bisa diwaca liwat tautané. Cathetan sing wis umum sadurungé fitur iki ana ora muncul ing daftar kajaba sampeyan menehi centhang dhéwé. Sampeyan bisa mbalèkaké dadi pribadi kapan waé; tautané langsung ora mlaku, nanging salinan ing njaba Jurnal Koneksi (tangkepan layar, cache mesin panelusur) ora bisa kita tarik maneh. Cathetan umum ora olèh ngemot tautan, email, nomer telpon, utawa sebutan @pangguna, lan pangurus bisa nyabut status umum cathetan sing nerak aturan.</li>
 <li><b>Foto profil:</b> disimpen ing panyimpenan sing bisa dibukak liwat tautan langsung. Sapa waé sing nduwèni tautané bisa mbukak gambar kuwi tanpa mlebu. Aja ngunggah foto sing ora arep sampeyan bagèkaké kanthi terbuka.</li>
 <li><b>Daftar pengikut lan sing dituruti:</b> bisa dideleng anggota sing wis mlebu, kalebu sapa nutut sapa.</li>
 <li><b>Pesen langsung:</b> mung bisa diwaca wong loro peserta obrolan.</li>
@@ -132,7 +132,7 @@ window.INFO_T = {
 <p>Éling: apa waé sing sampeyan tulis ing kiriman bisa disalin utawa dijupuk tangkepan layaré anggota liya ing njaba kendali kita.</p>
 
 <h3>5. Pihak katelu sing mbiyantu kita</h3>
-<p>Kita nganggo layanan iki kanggo mbukak Jurkon. Dheweké ngolah dhata miturut fungsiné lan tundhuk marang kabijakané dhéwé-dhéwé:</p>
+<p>Kita nganggo layanan iki kanggo mbukak Jurnal Koneksi. Dheweké ngolah dhata miturut fungsiné lan tundhuk marang kabijakané dhéwé-dhéwé:</p>
 <ul>
 <li><b>Supabase</b>: basis dhata, autentikasi, lan panyimpenan berkas (foto profil).</li>
 <li><b>GitHub Pages</b>: hosting kaca situs.</li>
@@ -141,11 +141,11 @@ window.INFO_T = {
 <li><b>Google</b>: mung yen sampeyan milih mlebu nganggo Google.</li>
 <li><b>Cloudflare Turnstile</b>: pamriksan kaamanan anti-bot ing kaca mlebu lan ndaftar. Nalika pamriksan mlaku, ramban sampeyan nyambung menyang server Cloudflare.</li>
 </ul>
-<p>Sawetara layanan iki bisa nyimpen dhata ing server ing njaba Indonesia. Kanthi nganggo Jurkon, sampeyan ngerti yen dhata sampeyan bisa diolah ing luar negeri dening panyedhiya kuwi.</p>
+<p>Sawetara layanan iki bisa nyimpen dhata ing server ing njaba Indonesia. Kanthi nganggo Jurnal Koneksi, sampeyan ngerti yen dhata sampeyan bisa diolah ing luar negeri dening panyedhiya kuwi.</p>
 
 <h3>6. Dhata sing disimpen ing piranti sampeyan</h3>
-<p>Jurkon ora nganggo cookie iklan utawa pelacak. Supaya bisa mlaku, aplikasi nyimpen ing ramban sampeyan: sesi mlebu, pilihan tema tampilan, pilihan basa, pilihan feed (Umum utawa Nutut), étungan sauntara saka upaya mlebu sing gagal (kanggo nahan tebakan tembung sandhi bola-bali), cache sauntara supaya kaca cepet dimuat lan bisa dibukak nalika sinyal ringkih, uga tandha sauntara kanggo cacah dideleng lan notifikasi. Dhata iki bisa dibusak liwat pengaturan ramban utawa nalika sampeyan metu.</p>
-<p>Kanggo mangerteni ing ngendi pengunjung anyar mandheg, Jurkon ngétung langkah umum (mbukak landing, mencet tombol miwiti, mbukak Jelajahi, mbukak kaca mlebu) minangka angka saben dina saben basa ing basis dhata kita dhéwé. Angka iki ora ngemot IP, id piranti, cookie, utawa dhata sing bisa nuduhaké siji wong, ora nganggo layanan analitik pihak katelu, lan ora dicathet yen ramban ngirim sinyal Do Not Track utawa Global Privacy Control.</p>
+<p>Jurnal Koneksi ora nganggo cookie iklan utawa pelacak. Supaya bisa mlaku, aplikasi nyimpen ing ramban sampeyan: sesi mlebu, pilihan tema tampilan, pilihan basa, pilihan feed (Umum utawa Nutut), étungan sauntara saka upaya mlebu sing gagal (kanggo nahan tebakan tembung sandhi bola-bali), cache sauntara supaya kaca cepet dimuat lan bisa dibukak nalika sinyal ringkih, uga tandha sauntara kanggo cacah dideleng lan notifikasi. Dhata iki bisa dibusak liwat pengaturan ramban utawa nalika sampeyan metu.</p>
+<p>Kanggo mangerteni ing ngendi pengunjung anyar mandheg, Jurnal Koneksi ngétung langkah umum (mbukak landing, mencet tombol miwiti, mbukak Jelajahi, mbukak kaca mlebu) minangka angka saben dina saben basa ing basis dhata kita dhéwé. Angka iki ora ngemot IP, id piranti, cookie, utawa dhata sing bisa nuduhaké siji wong, ora nganggo layanan analitik pihak katelu, lan ora dicathet yen ramban ngirim sinyal Do Not Track utawa Global Privacy Control.</p>
 
 <h3>7. Pira suwéné dhata disimpen lan kepriyé mbusaké</h3>
 <p>Dhata disimpen salawasé akun sampeyan aktif. Sampeyan bisa mbusak siji kiriman kapan waé. Yen sampeyan nganggo <b>Busak akun</b> ing Pengaturan, profil, kiriman, seneng, lan pesen sing sampeyan kirim dibusak kanthi permanen lan ora bisa dipulihaké. Salinan serep sing diurus panyedhiya infrastruktur bisa tetep kanggo wektu winates sadurungé kebusak otomatis. Laporan sing dibutuhaké kanggo njaga kaamanan lan kepatuhan hukum bisa kita simpen salawasé dibutuhaké kanggo tujuan kuwi.</p>
@@ -165,7 +165,7 @@ window.INFO_T = {
 <p>Kita nganggo watesan akses ing tingkat basis dhata, sambungan sing dienkripsi (HTTPS), lan watesan laju kanggo njaga dhata sampeyan. Senajan mangkono, ora ana sistem sing pancèn kebal. Anggoa tembung sandhi sing kuwat lan unik, aja dibagèkaké marang sapa waé, lan enggal hubungi kita yen sampeyan curiga akun sampeyan disalahgunakaké. Yen ana bocor dhata sing mbebayani sampeyan, kita bakal ngabari miturut katentuan hukum sing lumaku.</p>
 
 <h3>10. Umur pangguna</h3>
-<p>Jurkon ditujokaké kanggo pangguna sing umuré paling sethithik 17 taun. Kita ora kanthi sengaja ngumpulaké dhata saka bocah sing umuré kurang saka iku. Yen sampeyan wong tuwa utawa wali lan ngerti anak sampeyan ndaftar, hubungi kita supaya akuné bisa dibusak.</p>
+<p>Jurnal Koneksi ditujokaké kanggo pangguna sing umuré paling sethithik 17 taun. Kita ora kanthi sengaja ngumpulaké dhata saka bocah sing umuré kurang saka iku. Yen sampeyan wong tuwa utawa wali lan ngerti anak sampeyan ndaftar, hubungi kita supaya akuné bisa dibusak.</p>
 
 <h3>11. Owah-owahan kabijakan</h3>
 <p>Kabijakan iki bisa dianyarake. Tanggal anyaran pungkasan kacathet ing ndhuwur kaca. Kanggo owah-owahan sing penting, kita bakal ngabari liwat aplikasi.</p>

@@ -1,4 +1,4 @@
--- JURKON 037: pertanyaan harian MASUK KE KIRIMAN.
+-- JURNAL KONEKSI 037: pertanyaan harian MASUK KE KIRIMAN.
 -- Jawaban kini menyimpan teks pertanyaannya (posts.pertanyaan_teks) dan di umpan tampil kotak
 -- "Menjawab pertanyaan harian: <pertanyaan>" yang menaut ke halaman pertanyaan itu.
 -- Idempoten, aman dijalankan ulang. Jalankan SEBELUM mengunggah kode JS terbaru.

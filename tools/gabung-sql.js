@@ -12,7 +12,7 @@ const migrasi = fs.readdirSync(dir)
 const urut = ['schema.sql', ...migrasi].filter(f => fs.existsSync(path.join(dir, f)));
 if (urut[0] !== 'schema.sql') { console.error('schema.sql tidak ditemukan di sql/'); process.exit(1); }
 
-let isi = '-- JURKON: schema + semua migrasi (dibuat oleh tools/gabung-sql.js). JANGAN diedit; edit berkas aslinya.\n' +
+let isi = '-- JURNAL KONEKSI: schema + semua migrasi (dibuat oleh tools/gabung-sql.js). JANGAN diedit; edit berkas aslinya.\n' +
           '-- Untuk project Supabase baru. Tempel seluruhnya di SQL Editor lalu Run.\n\n';
 for (const f of urut) {
   isi += '-- ########## ' + f + ' ##########\n' + fs.readFileSync(path.join(dir, f), 'utf8').replace(/\s+$/, '') + '\n\n';

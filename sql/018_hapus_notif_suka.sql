@@ -1,4 +1,4 @@
--- JURKON 018: notifikasi "menyukai" ikut hilang bila suka dibatalkan (termasuk saat menekan "tidak suka",
+-- JURNAL KONEKSI 018: notifikasi "menyukai" ikut hilang bila suka dibatalkan (termasuk saat menekan "tidak suka",
 -- yang otomatis membatalkan suka). Tanpa ini, pemilik posting masih melihat notifikasi dari suka yang sudah tidak ada.
 -- Jalankan SEKALI di Supabase: SQL Editor > New query > tempel semua > Run. Aman diulang.
 -- Prasyarat: migrasi 005 dan 013 sudah dijalankan.

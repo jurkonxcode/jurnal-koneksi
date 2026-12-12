@@ -1,4 +1,4 @@
--- JURKON - Migrasi 006: feed Beranda dua bagian (Publik & Mengikuti)
+-- JURNAL KONEKSI - Migrasi 006: feed Beranda dua bagian (Publik & Mengikuti)
 -- Jalankan SEKALI di Supabase: SQL Editor > New query > tempel semua > Run. Aman diulang.
 -- Tidak mengubah tabel, data, atau kebijakan RLS. Hanya menambah mode 'ikuti' pada daftar_posting.
 --

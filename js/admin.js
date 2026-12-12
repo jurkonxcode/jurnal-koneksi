@@ -1,4 +1,4 @@
-// Pusat Kendali Jurkon (murthehelp/031411). Semua aksi lewat fungsi database admin_* (sql/020_panel_admin.sql)
+// Pusat Kendali Jurnal Koneksi (murthehelp/031411). Semua aksi lewat fungsi database admin_* (sql/020_panel_admin.sql)
 // yang memeriksa is_admin() DI SERVER. Pemeriksaan di layar ini (login, 2 langkah, kunci layar) hanya lapisan tambahan.
 (() => {
   'use strict';
@@ -97,7 +97,7 @@
 
   // ================================================================ GERBANG AKSES
   const gerbangEl = el('gerbang'), gerbangIsi = el('gerbangIsi'), appEl = el('app');
-  const merekHtml = '<div class="merek"><span class="merek-logo" aria-hidden="true">J</span><span class="merek-teks"><b>Jurkon</b><small>Pusat Kendali</small></span></div>';
+  const merekHtml = '<div class="merek"><span class="merek-logo" aria-hidden="true">J</span><span class="merek-teks"><b>Jurnal Koneksi</b><small>Pusat Kendali</small></span></div>';
   function tampilGerbang(html) {
     appEl.hidden = true; gerbangEl.hidden = false;
     gerbangIsi.innerHTML = merekHtml + html;
@@ -115,7 +115,7 @@
   let gagal = 0, sampai = 0;
 
   function gerbangLogin(info) {
-    tampilGerbang(`<h2>Masuk ke Pusat Kendali</h2><p class="ket">Khusus admin Jurkon. Akun biasa tidak bisa membuka panel ini.</p>
+    tampilGerbang(`<h2>Masuk ke Pusat Kendali</h2><p class="ket">Khusus admin Jurnal Koneksi. Akun biasa tidak bisa membuka panel ini.</p>
       <form id="fMasuk" novalidate>
         ${info ? `<div class="info" role="status">${esc(info)}</div>` : ''}
         <div class="galat" id="gGalat" role="alert" hidden></div>
@@ -167,7 +167,7 @@
 
   function gerbangDitolak(user) {
     tampilGerbang(`<div class="lencana-besar">${ikon('kunci')}</div><h2>Akses ditolak</h2>
-      <p class="ket">Akun <b>${esc(user.email || '')}</b> bukan admin Jurkon.</p>
+      <p class="ket">Akun <b>${esc(user.email || '')}</b> bukan admin Jurnal Koneksi.</p>
       <div style="display:grid;gap:10px"><a class="btn penuh" href="/">Ke aplikasi</a><button class="btn garis penuh" id="gKeluar" type="button">Ganti akun</button></div>`);
     el('gKeluar').onclick = keluar;
   }
@@ -269,7 +269,7 @@
       if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
     judulEl.textContent = TAB[nama].judul;
-    document.title = TAB[nama].judul + ' · Pusat Kendali Jurkon';
+    document.title = TAB[nama].judul + ' · Pusat Kendali Jurnal Koneksi';
     aksiAtas.innerHTML = '';
     const g = ++gen;
     isiEl.innerHTML = rangkaHtml;
@@ -644,7 +644,7 @@
     const data = await rpc('admin_daftar_admin');
     if (!aktif(g)) return;
     isiEl.innerHTML = `<div class="kartu"><h2>Beri akses admin</h2>
-      <p class="ket">Masukkan email akun Jurkon yang sudah terdaftar. Akun yang dibekukan tidak bisa dijadikan admin.</p>
+      <p class="ket">Masukkan email akun Jurnal Koneksi yang sudah terdaftar. Akun yang dibekukan tidak bisa dijadikan admin.</p>
       <div class="bar-alat" style="margin:0"><input type="email" id="adminEmail" style="flex:1;min-width:200px;width:auto" placeholder="email@contoh.com" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Email calon admin">
       <button type="button" class="btn" data-act="tambahAdmin">Jadikan admin</button></div></div>
       <div class="daftar" style="margin-top:16px">${data.map(a => `<article class="baris" style="align-items:center">${ava(a.username, null, true)}<div class="badan">
@@ -698,7 +698,7 @@
       // buang pendaftaran setengah jadi dari percobaan sebelumnya supaya tidak menumpuk
       const { tertunda } = await mfaDaftar();
       for (const f of tertunda) await db.auth.mfa.unenroll({ factorId: f.id });
-      const { data, error } = await db.auth.mfa.enroll({ factorType: 'totp', issuer: 'Jurkon Admin', friendlyName: 'Admin ' + new Date().toISOString().slice(0, 19) });
+      const { data, error } = await db.auth.mfa.enroll({ factorType: 'totp', issuer: 'Jurnal Koneksi Admin', friendlyName: 'Admin ' + new Date().toISOString().slice(0, 19) });
       if (error) throw error;
       mfaProses = data.id;
       mfaRahasia = (data.totp && data.totp.secret) || '';

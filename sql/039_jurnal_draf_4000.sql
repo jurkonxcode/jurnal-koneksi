@@ -1,4 +1,4 @@
--- JURKON 039: Jurnal: DRAF (simpan dulu, lanjutkan nanti) dan batas isi naik dari 2000 menjadi 4000 karakter.
+-- JURNAL KONEKSI 039: Jurnal: DRAF (simpan dulu, lanjutkan nanti) dan batas isi naik dari 2000 menjadi 4000 karakter.
 -- Jalankan SEKALI di Supabase: SQL Editor > New query > tempel semua > Run. Aman diulang.
 -- Prasyarat: migrasi 034_jurnal sudah dijalankan. Jalankan SEBELUM mengunggah kode JS terbaru.
 --

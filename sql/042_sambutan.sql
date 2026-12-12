@@ -1,4 +1,4 @@
--- JURKON 042: pesan sambutan otomatis untuk pengguna baru + kerangka asisten (balasan "hi/halo").
+-- JURNAL KONEKSI 042: pesan sambutan otomatis untuk pengguna baru + kerangka asisten (balasan "hi/halo").
 --
 -- Cara kerja:
 --   * Akun resmi pengirim: username 'jurkon'. Akun ini HARUS ada (lihat 009_akun_resmi.sql).
@@ -40,7 +40,7 @@ grant execute on function akun_resmi_uid(uuid) to authenticated;
 create or replace function teks_sambutan(bhs text, nama text) returns text
 language sql immutable as $$
   select replace(case bhs
-    when 'id' then $t$Halo, {nama}. Selamat datang di Jurkon.
+    when 'id' then $t$Halo, {nama}. Selamat datang di Jurnal Koneksi.
 
 Tarik napas panjang. Di sini, kamu nggak perlu buru-buru, nggak perlu pamer, dan nggak ada algoritma yang menuntutmu untuk terus scroll.
 
@@ -49,8 +49,8 @@ Catatanmu privat secara bawaan. Kamu bisa mulai dengan menulis jurnal pribadi, a
 Nikmati ketenangannya. Kalau butuh bantuan, ketik "hi" atau "halo" di sini.
 
 Salam hangat,
-Tim Jurkon$t$
-    when 'en' then $t$Hi, {nama}. Welcome to Jurkon.
+Tim Jurnal Koneksi$t$
+    when 'en' then $t$Hi, {nama}. Welcome to Jurnal Koneksi.
 
 Take a deep breath. Here, you don't have to rush, you don't have to show off, and there's no algorithm pushing you to keep scrolling.
 
@@ -59,8 +59,8 @@ Your notes are private by default. You can start by writing a personal journal e
 Enjoy the calm. If you need help, type "hi" or "hello" here.
 
 Warmly,
-The Jurkon Team$t$
-    when 'ms' then $t$Hai, {nama}. Selamat datang ke Jurkon.
+The Jurnal Koneksi Team$t$
+    when 'ms' then $t$Hai, {nama}. Selamat datang ke Jurnal Koneksi.
 
 Tarik nafas dalam-dalam. Di sini, awak tak perlu tergesa-gesa, tak perlu menunjuk-nunjuk, dan tiada algoritma yang memaksa awak terus menatal.
 
@@ -69,8 +69,8 @@ Nota awak peribadi secara lalai. Awak boleh mulakan dengan menulis jurnal periba
 Nikmati ketenangannya. Kalau perlukan bantuan, taip "hi" atau "helo" di sini.
 
 Salam hangat,
-Pasukan Jurkon$t$
-    when 'jv' then $t$Halo, {nama}. Sugeng rawuh ing Jurkon.
+Pasukan Jurnal Koneksi$t$
+    when 'jv' then $t$Halo, {nama}. Sugeng rawuh ing Jurnal Koneksi.
 
 Narik napas dawa. Ing kene, kowe ora perlu kesusu, ora perlu pamer, lan ora ana algoritma sing meksa kowe terus nggulung layar.
 
@@ -79,8 +79,8 @@ Catetanmu pribadi sacara bawaan. Kowe bisa miwiti nulis jurnal pribadi, utawa ma
 Nikmatana katentremane. Yen butuh pitulungan, ketik "hi" utawa "halo" ing kene.
 
 Salam anget,
-Tim Jurkon$t$
-    when 'su' then $t$Halo, {nama}. Wilujeng sumping di Jurkon.
+Tim Jurnal Koneksi$t$
+    when 'su' then $t$Halo, {nama}. Wilujeng sumping di Jurnal Koneksi.
 
 Tarik napas panjang. Di dieu, anjeun teu kedah buru-buru, teu kedah pamer, sareng teu aya algoritma anu maksa anjeun terus ngagulung.
 
@@ -89,8 +89,8 @@ Catetan anjeun pribadi sacara bawaan. Anjeun tiasa ngamimitian ku nulis jurnal p
 Nikmati katengtremanana. Upami peryogi pitulung, ketik "hi" atanapi "halo" di dieu.
 
 Salam anget,
-Tim Jurkon$t$
-    when 'zh' then $t$你好，{nama}。欢迎来到 Jurkon。
+Tim Jurnal Koneksi$t$
+    when 'zh' then $t$你好，{nama}。欢迎来到 Jurnal Koneksi。
 
 深呼吸一下。在这里，你不用着急，不用炫耀，也没有算法逼着你不停地刷。
 
@@ -99,8 +99,8 @@ Tim Jurkon$t$
 慢慢享受这份宁静。需要帮助的话，在这里输入“hi”或“你好”。
 
 温暖问候，
-Jurkon 团队$t$
-    when 'ja' then $t$こんにちは、{nama}さん。Jurkonへようこそ。
+Jurnal Koneksi 团队$t$
+    when 'ja' then $t$こんにちは、{nama}さん。Jurnal Koneksiへようこそ。
 
 ゆっくり深呼吸をしてください。ここでは、急ぐ必要も、自慢する必要もありません。スクロールし続けるよう迫るアルゴリズムもありません。
 
@@ -109,8 +109,8 @@ Jurkon 团队$t$
 静けさをゆっくり味わってください。困ったときは、ここに「hi」または「こんにちは」と入力してください。
 
 あたたかい気持ちを込めて、
-Jurkon チーム$t$
-    when 'ko' then $t$안녕하세요, {nama}님. Jurkon에 오신 것을 환영합니다.
+Jurnal Koneksi チーム$t$
+    when 'ko' then $t$안녕하세요, {nama}님. Jurnal Koneksi에 오신 것을 환영합니다.
 
 숨을 크게 들이쉬어 보세요. 여기서는 서두르지 않아도 되고, 자랑하지 않아도 되며, 계속 스크롤하라고 재촉하는 알고리즘도 없습니다.
 
@@ -119,8 +119,8 @@ Jurkon チーム$t$
 고요함을 마음껏 누리세요. 도움이 필요하면 여기에 "hi" 또는 "안녕"이라고 입력해 주세요.
 
 따뜻한 마음을 담아,
-Jurkon 팀$t$
-    when 'hi' then $t$नमस्ते, {nama}। Jurkon में आपका स्वागत है।
+Jurnal Koneksi 팀$t$
+    when 'hi' then $t$नमस्ते, {nama}। Jurnal Koneksi में आपका स्वागत है।
 
 एक गहरी साँस लीजिए। यहाँ आपको जल्दबाज़ी करने की ज़रूरत नहीं है, दिखावा करने की ज़रूरत नहीं है, और कोई एल्गोरिदम आपको लगातार स्क्रॉल करने के लिए मजबूर नहीं करता।
 
@@ -129,8 +129,8 @@ Jurkon 팀$t$
 इस शांति का आनंद लीजिए। मदद चाहिए तो यहाँ "hi" या "नमस्ते" लिखिए।
 
 गर्मजोशी के साथ,
-Jurkon टीम$t$
-    else $t$Hi, {nama}. Welcome to Jurkon.
+Jurnal Koneksi टीम$t$
+    else $t$Hi, {nama}. Welcome to Jurnal Koneksi.
 
 Take a deep breath. Here, you don't have to rush, you don't have to show off, and there's no algorithm pushing you to keep scrolling.
 
@@ -139,7 +139,7 @@ Your notes are private by default. You can start by writing a personal journal e
 Enjoy the calm. If you need help, type "hi" or "hello" here.
 
 Warmly,
-The Jurkon Team$t$ end, '{nama}', nama);
+The Jurnal Koneksi Team$t$ end, '{nama}', nama);
 $$;
 
 create or replace function teks_asisten_sementara(bhs text, nama text) returns text
@@ -147,34 +147,34 @@ language sql immutable as $$
   select replace(case bhs
     when 'id' then $t$Halo, {nama}! Senang kamu menyapa.
 
-Asisten Jurkon masih kami siapkan, jadi balasan otomatis belum tersedia. Sementara itu, kamu bisa mulai menulis di Jurnal, menjawab Pertanyaan Harian, atau membuka Pusat bantuan di Pengaturan.$t$
+Asisten Jurnal Koneksi masih kami siapkan, jadi balasan otomatis belum tersedia. Sementara itu, kamu bisa mulai menulis di Jurnal, menjawab Pertanyaan Harian, atau membuka Pusat bantuan di Pengaturan.$t$
     when 'en' then $t$Hi, {nama}! Nice to hear from you.
 
-The Jurkon assistant is still being prepared, so automatic replies aren't available yet. In the meantime, you can start writing in Journal, answer the Daily Question, or open the Help center in Settings.$t$
+The Jurnal Koneksi assistant is still being prepared, so automatic replies aren't available yet. In the meantime, you can start writing in Journal, answer the Daily Question, or open the Help center in Settings.$t$
     when 'ms' then $t$Hai, {nama}! Seronok awak menyapa.
 
-Pembantu Jurkon masih kami sediakan, jadi balasan automatik belum tersedia. Sementara itu, awak boleh mula menulis dalam Jurnal, menjawab Soalan Harian, atau membuka Pusat bantuan di Tetapan.$t$
+Pembantu Jurnal Koneksi masih kami sediakan, jadi balasan automatik belum tersedia. Sementara itu, awak boleh mula menulis dalam Jurnal, menjawab Soalan Harian, atau membuka Pusat bantuan di Tetapan.$t$
     when 'jv' then $t$Halo, {nama}! Seneng kowe nyapa.
 
-Asisten Jurkon isih kita siapake, dadi wangsulan otomatis durung kasedhiya. Sauntara kuwi, kowe bisa miwiti nulis ing Jurnal, mangsuli Pitakonan Saben Dina, utawa mbukak Pusat bantuan ing Pengaturan.$t$
+Asisten Jurnal Koneksi isih kita siapake, dadi wangsulan otomatis durung kasedhiya. Sauntara kuwi, kowe bisa miwiti nulis ing Jurnal, mangsuli Pitakonan Saben Dina, utawa mbukak Pusat bantuan ing Pengaturan.$t$
     when 'su' then $t$Halo, {nama}! Bagja anjeun nyapa.
 
-Asisten Jurkon masih disiapkeun, janten waleran otomatis acan sayogi. Samentawis éta, anjeun tiasa ngamimitian nulis dina Jurnal, ngajawab Patarosan Poéan, atanapi muka Pusat bantuan di Pengaturan.$t$
+Asisten Jurnal Koneksi masih disiapkeun, janten waleran otomatis acan sayogi. Samentawis éta, anjeun tiasa ngamimitian nulis dina Jurnal, ngajawab Patarosan Poéan, atanapi muka Pusat bantuan di Pengaturan.$t$
     when 'zh' then $t$你好，{nama}！很高兴收到你的问候。
 
-Jurkon 助手还在准备中，暂时无法自动回复。在此期间，你可以开始写日记、回答“每日一问”，或在设置中打开帮助中心。$t$
+Jurnal Koneksi 助手还在准备中，暂时无法自动回复。在此期间，你可以开始写日记、回答“每日一问”，或在设置中打开帮助中心。$t$
     when 'ja' then $t$こんにちは、{nama}さん。メッセージありがとうございます。
 
-Jurkonのアシスタントは現在準備中のため、自動返信はまだご利用いただけません。それまでの間は、日記を書いたり、「毎日の質問」に答えたり、設定からヘルプセンターを開いたりしてみてください。$t$
+Jurnal Koneksiのアシスタントは現在準備中のため、自動返信はまだご利用いただけません。それまでの間は、日記を書いたり、「毎日の質問」に答えたり、設定からヘルプセンターを開いたりしてみてください。$t$
     when 'ko' then $t$안녕하세요, {nama}님! 인사해 주셔서 반가워요.
 
-Jurkon 도우미는 아직 준비 중이라 자동 답장을 보내 드릴 수 없어요. 그동안 일기를 쓰거나 '일일 질문'에 답하거나, 설정에서 고객센터를 열어 보세요.$t$
+Jurnal Koneksi 도우미는 아직 준비 중이라 자동 답장을 보내 드릴 수 없어요. 그동안 일기를 쓰거나 '일일 질문'에 답하거나, 설정에서 고객센터를 열어 보세요.$t$
     when 'hi' then $t$नमस्ते, {nama}! आपका संदेश पाकर अच्छा लगा।
 
-Jurkon असिस्टेंट अभी तैयार किया जा रहा है, इसलिए अपने-आप जवाब देना अभी शुरू नहीं हुआ है। तब तक आप डायरी लिख सकते हैं, "रोज़ का सवाल" का जवाब दे सकते हैं, या सेटिंग्स में सहायता केंद्र खोल सकते हैं।$t$
+Jurnal Koneksi असिस्टेंट अभी तैयार किया जा रहा है, इसलिए अपने-आप जवाब देना अभी शुरू नहीं हुआ है। तब तक आप डायरी लिख सकते हैं, "रोज़ का सवाल" का जवाब दे सकते हैं, या सेटिंग्स में सहायता केंद्र खोल सकते हैं।$t$
     else $t$Hi, {nama}! Nice to hear from you.
 
-The Jurkon assistant is still being prepared, so automatic replies aren't available yet. In the meantime, you can start writing in Journal, answer the Daily Question, or open the Help center in Settings.$t$ end, '{nama}', nama);
+The Jurnal Koneksi assistant is still being prepared, so automatic replies aren't available yet. In the meantime, you can start writing in Journal, answer the Daily Question, or open the Help center in Settings.$t$ end, '{nama}', nama);
 $$;
 revoke execute on function teks_sambutan(text, text), teks_asisten_sementara(text, text) from public, anon, authenticated;
 

@@ -8,8 +8,8 @@ function urlFoto(f) {
   return SUPABASE_URL + '/storage/v1/object/public/avatar/' + String(f).split('/').map(encodeURIComponent).join('/');
 }
 
-// Ilustrasi avatar bawaan "benang jahit": karya orisinal Jurkon yang digambar oleh algoritma di bawah (bukan foto, bukan aset
-// pihak lain). Terinspirasi logo Jurkon (kertas sobek dengan benang merah yang menghubungkan titik). Setiap akun mendapat
+// Ilustrasi avatar bawaan "benang jahit": karya orisinal Jurnal Koneksi yang digambar oleh algoritma di bawah (bukan foto, bukan aset
+// pihak lain). Terinspirasi logo Jurnal Koneksi (kertas sobek dengan benang merah yang menghubungkan titik). Setiap akun mendapat
 // komposisi sendiri (warna kertas, warna benang, jumlah dan letak titik) yang tetap sama selama seed-nya sama.
 // Seed = username (stabil walau nama tampilan diganti). Tanpa seed, dipakai teks nama.
 function benihAvatar(teks) {            // FNV-1a 32 bit

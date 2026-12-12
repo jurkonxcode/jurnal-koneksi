@@ -107,7 +107,7 @@
     // Merek
     ctx.fillStyle = tm.aksen; ctx.beginPath(); ctx.arc(m + 12, H - 100, 12, 0, Math.PI * 2); ctx.fill();
     ctx.fillStyle = tm.teks; ctx.font = '700 40px ' + SERIF;
-    ctx.fillText('Jurkon', m + 40, H - 87);
+    ctx.fillText('Jurnal Koneksi', m + 40, H - 87);
     ctx.fillStyle = tm.redup; ctx.font = '400 30px ' + SANS; ctx.textAlign = 'right';
     ctx.fillText('jurkon.my.id', W - m, H - 90);
     ctx.textAlign = 'left';

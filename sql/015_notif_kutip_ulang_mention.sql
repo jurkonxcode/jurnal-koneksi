@@ -1,4 +1,4 @@
--- JURKON 015: notifikasi kutip, posting ulang, dan mention @username (satu migrasi).
+-- JURNAL KONEKSI 015: notifikasi kutip, posting ulang, dan mention @username (satu migrasi).
 -- Jalankan SEKALI di Supabase: SQL Editor > New query > tempel semua > Run. Aman diulang.
 -- Prasyarat: migrasi 002, 005, 013 (kolom jenis/kutip_id) dan 014 sudah dijalankan.
 -- Jalankan SEBELUM mengunggah kode JS terbaru.

@@ -1,4 +1,4 @@
--- JURKON 007: anti-spam menyeluruh. Jalankan di Supabase SQL Editor. Aman dijalankan ulang.
+-- JURNAL KONEKSI 007: anti-spam menyeluruh. Jalankan di Supabase SQL Editor. Aman dijalankan ulang.
 -- Menambah/mengganti: batas laju posting, balasan, pesan, suka, ikuti; deteksi duplikat,
 -- tautan & mention berlebihan, karakter berulang; batas lebih ketat untuk akun baru (3 hari);
 -- batas ganti username sekali sehari.

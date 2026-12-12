@@ -1,4 +1,4 @@
-// PAKET v7 Jurkon: header bermerek + lonceng notifikasi + dock mengambang + Jelajah dengan cakupan otomatis.
+// PAKET v7 Jurnal Koneksi: header bermerek + lonceng notifikasi + dock mengambang + Jelajah dengan cakupan otomatis.
 // Mengubah: css/style.css, js/nav.js, js/explore.js, js/bahasa.js. Aman dijalankan ulang (menggantikan v6/v7 lama).
 // Pasang (dari akar repo):
 //   node tools/pasang-paket-v7.js && node tools/pecah-bahasa.js && node tools/cek-bahasa.js && node tools/naikkan-cache.js

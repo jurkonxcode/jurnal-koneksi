@@ -1,4 +1,4 @@
-// Pemeriksa konten: kata/frasa yang dilarang di Indonesia atau aturan Jurkon.
+// Pemeriksa konten: kata/frasa yang dilarang di Indonesia atau aturan Jurnal Koneksi.
 // Bergantung pada js/filter-data.js (dimuat sebelum file ini).
 // Pemeriksaan di sini untuk kenyamanan pengguna (peringatan langsung). Penjagaan sebenarnya
 // ada di database (sql/004_filter_konten.sql), jadi tidak bisa dilewati lewat skrip.

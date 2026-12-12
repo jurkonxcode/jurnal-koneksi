@@ -1,4 +1,4 @@
--- JURKON 010: tab Catatan / Balasan / Menyukai di profil + jumlah views (dilihat) per posting.
+-- JURNAL KONEKSI 010: tab Catatan / Balasan / Menyukai di profil + jumlah views (dilihat) per posting.
 -- Jalankan SEKALI di Supabase: SQL Editor > New query > tempel semua > Run. Aman dijalankan ulang.
 -- Jalankan SEBELUM mengunggah kode JS terbaru ke GitHub.
 --

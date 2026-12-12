@@ -9,7 +9,7 @@
 //                        data-i-aria="kunci"   -> aria-label
 //                        data-i-title="kunci"  -> atribut title
 //                        data-i-phs="kunci"    -> placeholder bergantian (dipisah |), dibaca ui.js
-//                        data-i-doc="kunci"    -> judul tab browser ("<teks> · Jurkon")
+//                        data-i-doc="kunci"    -> judul tab browser ("<teks> · Jurnal Koneksi")
 (function () {
   var DAFTAR = I18N_BAHASA, KAMUS = (typeof I18N_KAMUS !== 'undefined') ? I18N_KAMUS : {};   // satu bahasa saja (js/bahasa/<kode>.js), nilainya teks langsung
   var KUNCI = 'bahasa';
@@ -58,7 +58,7 @@
     var doc = document.querySelector('title[data-i-doc]');
     if (doc && akar === document) {
       var awal = JUDUL_AWAL.exec(document.title);     // pertahankan hitungan "(3) " dari notifikasi
-      document.title = (awal ? awal[0] : '') + t(doc.getAttribute('data-i-doc')) + ' · Jurkon';
+      document.title = (awal ? awal[0] : '') + t(doc.getAttribute('data-i-doc')) + ' · Jurnal Koneksi';
     }
   }
 

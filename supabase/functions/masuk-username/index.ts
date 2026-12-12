@@ -10,7 +10,7 @@
 // Bila CAPTCHA Supabase Auth aktif, token Turnstile dari klien diteruskan apa adanya.
 import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.45.4';
 
-// Hanya situs Jurkon yang boleh memanggil fungsi ini dari browser. Tambah asal lain (mis. pratinjau Codespaces)
+// Hanya situs Jurnal Koneksi yang boleh memanggil fungsi ini dari browser. Tambah asal lain (mis. pratinjau Codespaces)
 // tanpa mengubah kode:  supabase secrets set ALLOWED_ORIGINS="https://jurkon.my.id,https://www.jurkon.my.id,https://xxxx.app.github.dev"
 const IZIN = (Deno.env.get('ALLOWED_ORIGINS') || 'https://jurkon.my.id,https://www.jurkon.my.id').split(',').map(x => x.trim()).filter(Boolean);
 function cors(req: Request): Record<string, string> {

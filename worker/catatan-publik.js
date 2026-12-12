@@ -1,5 +1,5 @@
 // Cloudflare Worker: pratinjau OG dinamis untuk catatan publik dan sitemap-nya.
-// Kenapa perlu: situs Jurkon statis (GitHub Pages). Crawler WhatsApp/X/Facebook tidak menjalankan JavaScript,
+// Kenapa perlu: situs Jurnal Koneksi statis (GitHub Pages). Crawler WhatsApp/X/Facebook tidak menjalankan JavaScript,
 // jadi tanpa ini semua tautan catatan tampil dengan judul generik. Worker membaca catatan lewat
 // catatan_publik(id) (hanya data publik) dan menulis ulang <title>/meta di HTML n.html.
 //
@@ -47,7 +47,7 @@ async function halaman(env, url) {
   if (!c) return new Response(asal.body, { status: 404, headers: Object.assign({ 'x-robots-tag': 'noindex' }, kepala) });
 
   const nama = c.nama || c.username;
-  const judul = nama + ' (@' + c.username + ') di Jurkon: “' + potong(c.content, 70) + '”';
+  const judul = nama + ' (@' + c.username + ') di Jurnal Koneksi: “' + potong(c.content, 70) + '”';
   const desk = potong(c.content, 155);
   const kanon = SITUS + '/n?id=' + c.id;
   const set = (atr, nilai) => ({ element(e) { e.setAttribute(atr, nilai); } });
@@ -82,7 +82,7 @@ async function halamanDetail(env, url) {
   }
   if (!c) return new Response(asal.body, { status: asal.status, headers: kepala });
   const nama = c.nama || c.username;
-  const judul = nama + ' (@' + c.username + ') di Jurkon: “' + potong(c.cuplikan, 70) + '”';
+  const judul = nama + ' (@' + c.username + ') di Jurnal Koneksi: “' + potong(c.cuplikan, 70) + '”';
   const desk = potong(c.cuplikan, 155);
   const kanon = SITUS + '/detail.html?id=' + c.id;
   const set = (atr, nilai) => ({ element(e) { e.setAttribute(atr, nilai); } });
@@ -116,8 +116,8 @@ async function halamanProfil(env, url, mentah) {
   if (!c) return new Response(asal.body, { status: 200, headers: Object.assign({ 'x-robots-tag': 'noindex' }, kepala) });
 
   const nama = c.nama || c.username;
-  const judul = nama + ' (@' + c.username + ') di Jurkon';
-  const desk = potong(c.bio || 'Jurkon (Jurnal Koneksi): tempat menulis dan terhubung tanpa algoritma.', 155);
+  const judul = nama + ' (@' + c.username + ') di Jurnal Koneksi';
+  const desk = potong(c.bio || 'Jurnal Koneksi (Jurnal Koneksi): tempat menulis dan terhubung tanpa algoritma.', 155);
   const kanon = SITUS + '/@' + c.username;
   const foto = c.foto && !/^[a-z]+:/i.test(c.foto)
     ? env.SUPABASE_URL + '/storage/v1/object/public/avatar/' + String(c.foto).split('/').map(encodeURIComponent).join('/') : '';

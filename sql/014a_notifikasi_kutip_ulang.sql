@@ -1,4 +1,4 @@
--- JURKON 014: notifikasi saat postinganmu dikutip atau diposting ulang.
+-- JURNAL KONEKSI 014: notifikasi saat postinganmu dikutip atau diposting ulang.
 -- Jalankan di Supabase: SQL Editor > New query > Run. Aman dijalankan berulang.
 -- Prasyarat: 005 (notifikasi) dan 013 (kutip & posting ulang) sudah dijalankan.
 -- Catatan: "tidak suka" SENGAJA tidak mengirim notifikasi, supaya siapa yang tidak suka tetap privat.

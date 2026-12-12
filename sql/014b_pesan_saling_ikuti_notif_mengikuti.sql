@@ -1,4 +1,4 @@
--- JURKON 014: (1) pesan hanya antar akun yang SALING MENGIKUTI,
+-- JURNAL KONEKSI 014: (1) pesan hanya antar akun yang SALING MENGIKUTI,
 --              (2) notifikasi terpisah untuk catatan baru dari akun yang diikuti.
 -- Jalankan SEKALI di Supabase: SQL Editor > New query > tempel semua > Run. Aman diulang.
 -- Prasyarat: migrasi 002 dan 005 sudah dijalankan. Jalankan SEBELUM mengunggah kode JS terbaru.

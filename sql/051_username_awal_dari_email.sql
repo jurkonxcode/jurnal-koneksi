@@ -1,4 +1,4 @@
--- JURKON 051: username awal akun baru dibuat dari nama depan email (bagian sebelum "@").
+-- JURNAL KONEKSI 051: username awal akun baru dibuat dari nama depan email (bagian sebelum "@").
 -- Contoh: budi.santoso@gmail.com -> budisantoso. Pengguna tetap memilih/mengganti sendiri di layar "selamat".
 -- Aturan: huruf kecil + angka, maksimal 20 karakter, harus lolos alasan_username() (040). Bila terpakai, ditambah
 -- akhiran acak (_xxxx). Bila terlalu pendek / tidak lolos aturan, memakai username netral buat_username() seperti sebelumnya.

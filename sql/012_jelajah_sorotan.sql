@@ -1,4 +1,4 @@
--- JURKON 012: Jelajah hanya menampilkan "Sorotan":
+-- JURNAL KONEKSI 012: Jelajah hanya menampilkan "Sorotan":
 --   (a) posting utama yang jumlah "dilihat"-nya mencapai ambang (bawaan 100.000), ATAU
 --   (b) posting yang diklasifikasikan/dipilih admin sebagai sorotan (kolom posts.disorot).
 -- Jalankan SEKALI di Supabase: SQL Editor > New query > tempel semua > Run. Aman dijalankan ulang.

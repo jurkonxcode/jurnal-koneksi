@@ -1,4 +1,4 @@
--- JURKON 043: detail perangkat pada riwayat sesi login.
+-- JURNAL KONEKSI 043: detail perangkat pada riwayat sesi login.
 -- Menambah: model perangkat (contoh "SM-S918B", "iPhone"), versi OS, versi peramban, dan cara masuk (email / google).
 -- Bergantung pada 041_sesi_login.sql. Aman diulang. Jalankan di Supabase SQL Editor SEBELUM memasang
 -- Edge Function `catat-sesi` dan JS terbaru.

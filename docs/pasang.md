@@ -1,6 +1,6 @@
 # Pasang dan rilis
 
-Panduan memasang Jurkon dari nol, urutan SQL, dan cara merilis pembaruan.
+Panduan memasang Jurnal Koneksi dari nol, urutan SQL, dan cara merilis pembaruan.
 
 ## Langkah pasang
 1. **Supabase**: buat project baru → SQL Editor → tempel isi `sql/schema.sql` → Run.

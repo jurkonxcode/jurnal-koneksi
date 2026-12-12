@@ -1,4 +1,4 @@
-# Update Jurkon, 4 November 2026 (Jelajah tidak lagi kosong)
+# Update Jurnal Koneksi, 4 November 2026 (Jelajah tidak lagi kosong)
 
 **Diuji di Chromium dengan data tiruan (390 dan 1280 px), belum di produksi.** Tanpa SQL baru: memakai `daftar_posting` (mode `semua`), `posting_sorotan` (012), dan `saran_akun` (044) yang sudah ada.
 
@@ -17,7 +17,7 @@ Setelah unggah: tulis satu catatan lewat akun @jurkon tiap hari dan sorot yang b
 
 ---
 
-# Update Jurkon, 3 November 2026 (tindak lanjut audit)
+# Update Jurnal Koneksi, 3 November 2026 (tindak lanjut audit)
 
 Perbaikan dari audit kode dan penyamaan dokumen dengan isi repo. Tanpa SQL.
 
@@ -103,7 +103,7 @@ Uji manual: daftar (sandi tidak sama, sandi lemah, email baru, email sudah terda
 # Handoff tambahan, 1 November 2026 (login: bahasa + SEO)
 
 **Belum diuji di browser.** Yang dijalankan: `node tools/pecah-bahasa.js`, `node tools/cek-bahasa.js` (550 kunci x 7 bahasa, OK), `node --check js/bahasa-muat.js`, `node tools/naikkan-cache.js`, JSON-LD dan `sitemap.xml` di-parse.
-Berubah: `login.html` (H1 terlihat + subjudul, tombol "Buat akun baru", tautan Apa itu Jurkon / Jelajahi / Pusat bantuan, `robots` jadi index, title/description/OG/Twitter baru, JSON-LD), `css/login.css`, `js/bahasa.js` (+ turunan `js/bahasa/*.js`, `js/bahasa-muat.js`), `tools/pecah-bahasa.js` (crawler memakai bahasa Indonesia), `sitemap.xml` (+ `login.html`), `docs/seo.md`, `sw.js`.
+Berubah: `login.html` (H1 terlihat + subjudul, tombol "Buat akun baru", tautan Apa itu Jurnal Koneksi / Jelajahi / Pusat bantuan, `robots` jadi index, title/description/OG/Twitter baru, JSON-LD), `css/login.css`, `js/bahasa.js` (+ turunan `js/bahasa/*.js`, `js/bahasa-muat.js`), `tools/pecah-bahasa.js` (crawler memakai bahasa Indonesia), `sitemap.xml` (+ `login.html`), `docs/seo.md`, `sw.js`.
 Kunci baru: `auth.judulDoc`, `auth.sub`. Teks id dan en dipoles untuk semua pesan galat login; ms/jv/su/zh/ja hanya berubah di tempat maknanya ikut berubah (`auth.daftar`, `auth.sandiPh`, `auth.setujuHtml`, kunci baru). Terjemahan Jawa dan Sunda sebaiknya dibaca penutur asli.
 Uji manual: login (masuk, daftar, lupa sandi, pesan galat), tema Kertas/Gelap/Kaca/Awan di 320 dan 390 px, ganti bahasa lalu muat ulang. Setelah unggah: Search Console > Pemeriksaan URL > `https://jurkon.my.id/login.html` > Minta pengindeksan, lalu kirim ulang `sitemap.xml`.
 
@@ -151,7 +151,7 @@ Ide berikutnya: indikator kekuatan sandi, login Google/Apple (butuh konfigurasi 
 
 ---
 
-# Handoff Jurkon, 31 Oktober 2026
+# Handoff Jurnal Koneksi, 31 Oktober 2026
 
 Sesi ini: usulan fitur halaman profil, nomor 1 dan 2 selesai. Tidak ada SQL baru.
 
@@ -291,5 +291,5 @@ Ide berikutnya: balas pesan tertentu (kolom `balas_id`), tanda sudah dibaca, rea
 Syarat: akun dengan username `jurkon` harus ada (migrasi 009). Jalankan 042 di Supabase SQL Editor SEBELUM mengunggah JS. Semua pengguna yang sudah ada saat itu ditandai "sudah" sehingga tidak dikirimi sambutan.
 Pesan sambutan: sembilan bahasa (id, en, ms, jv, su, zh, ja, ko, hi), teks ada di fungsi `teks_sambutan`. Terjemahan selain Indonesia dan Inggris sebaiknya dicek penutur asli. Nama diambil dari `profiles.nama` (cadangan: username).
 Asisten: trigger `asisten_pesan_trg` memanggil `asisten_balas(percakapan, pengguna, pengirim, teks)` untuk setiap pesan pengguna ke `jurkon`. Sekarang isinya hanya membalas sapaan (hi, halo, hello, dst.) dengan teks sementara `teks_asisten_sementara`. Saat asisten sudah jadi, ganti isi `asisten_balas()` saja (mis. kirim ke Edge Function lewat pg_net, lalu Edge Function menyimpan balasan lewat service_role).
-Uji manual: daftar akun baru (bahasa ponsel Inggris dan Indonesia), buka Pesan (ada percakapan dari Jurkon + notifikasi), balas "hi" (muncul balasan sementara), kirim "hi" berulang cepat (hanya satu balasan per 30 detik), akun lama tidak dikirimi apa pun.
+Uji manual: daftar akun baru (bahasa ponsel Inggris dan Indonesia), buka Pesan (ada percakapan dari Jurnal Koneksi + notifikasi), balas "hi" (muncul balasan sementara), kirim "hi" berulang cepat (hanya satu balasan per 30 detik), akun lama tidak dikirimi apa pun.
 

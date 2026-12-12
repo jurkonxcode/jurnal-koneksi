@@ -1,4 +1,4 @@
--- JURKON 028: lencana verified yang bisa diberikan admin dari Pusat Kendali.
+-- JURNAL KONEKSI 028: lencana verified yang bisa diberikan admin dari Pusat Kendali.
 -- Jalankan SEKALI di Supabase: SQL Editor > New query > tempel semua > Run. Aman dijalankan ulang.
 -- Syarat: 020 dan 021 sudah dijalankan. Jalankan SEBELUM mengunggah kode JS terbaru.
 --

@@ -7,7 +7,7 @@
 // Opsional: supabase secrets set GEO_URL="https://ipwho.is/{ip}"   (lihat catatan layanan di bawah)
 //
 // Layanan bawaan ipwho.is: gratis, HTTPS, tanpa kunci, memberi kota + ISP + ASN. Batas dan syaratnya ditentukan
-// penyedia; bila trafik Jurkon besar, ganti ke layanan berbayar (ipinfo, ipapi, MaxMind) lewat GEO_URL / kode bawah.
+// penyedia; bila trafik Jurnal Koneksi besar, ganti ke layanan berbayar (ipinfo, ipapi, MaxMind) lewat GEO_URL / kode bawah.
 import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.45.4';
 
 const CORS = {

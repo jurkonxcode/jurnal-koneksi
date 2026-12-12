@@ -1,7 +1,7 @@
 // Isi dengan data dari Supabase > Project Settings > API
 // HANYA pakai "anon public key". JANGAN PERNAH pakai service_role key.
-const SUPABASE_URL = 'https://tpgxwybhhdnclsnkmjpx.supabase.co';
-const SUPABASE_ANON_KEY = 'sb_publishable_yHY9Z4Et88Q1WGbajwzgqA_btum4hGt';
+const SUPABASE_URL = 'https://yghgmfvlthzcuhelqesr.supabase.co';
+const SUPABASE_ANON_KEY = 'sb_publishable_kRhUqqmzTHW7igXOPPrcZA_VRHQ9C94';
 
 // Kunci SITUS Cloudflare Turnstile (publik, aman ditaruh di sini). Kosong = CAPTCHA mati.
 // WAJIB diisi bersamaan dengan mengaktifkan CAPTCHA di Supabase (Authentication > Attack Protection), lihat README.
@@ -84,7 +84,7 @@ function waktu(iso) {
   return new Date(iso).toLocaleDateString(I18n.locale, { day: 'numeric', month: 'short', year: 'numeric' });
 }
 
-// Tujuan setelah masuk: hanya halaman Jurkon sendiri (nama berkas .html + query sederhana), tidak pernah alamat luar
+// Tujuan setelah masuk: hanya halaman Jurnal Koneksi sendiri (nama berkas .html + query sederhana), tidak pernah alamat luar
 function lanjutAman(mentah) {
   try {
     if (mentah == null) mentah = new URLSearchParams(location.search).get('lanjut');

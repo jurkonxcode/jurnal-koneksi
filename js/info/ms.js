@@ -5,10 +5,10 @@ window.INFO_T = {
   catatan: 'Jika terjemahan ini berbeza daripada versi Bahasa Indonesia, versi Bahasa Indonesia yang terpakai.',
 
   tentang: {
-    h1: 'Tentang Jurkon',
+    h1: 'Tentang Jurnal Koneksi',
     desc: 'Media sosial buatan Indonesia. Menulis hanya 250 aksara, suapan ada penghujungnya, dan anda boleh menitipkan catatan untuk diri sendiri setahun lagi.',
     html: `
-<p><b>Jurnal Koneksi</b> (Jurkon) ialah media sosial minimalis tempat anda menulis catatan ringkas dan berhubung dengan orang lain tanpa keriuhan yang berlebihan.</p>
+<p><b>Jurnal Koneksi</b> (Jurnal Koneksi) ialah media sosial minimalis tempat anda menulis catatan ringkas dan berhubung dengan orang lain tanpa keriuhan yang berlebihan.</p>
 
 <h3>Prinsip kami</h3>
 <ul>
@@ -19,7 +19,7 @@ window.INFO_T = {
 </ul>
 
 <h3>Cara ia berfungsi</h3>
-<p>Jurkon dibina dengan HTML, CSS, dan JavaScript biasa, dengan Supabase sebagai pangkalan data dan pengesahan, dan dihoskan di GitHub Pages. Anda boleh memasangnya pada skrin utama telefon seperti aplikasi.</p>
+<p>Jurnal Koneksi dibina dengan HTML, CSS, dan JavaScript biasa, dengan Supabase sebagai pangkalan data dan pengesahan, dan dihoskan di GitHub Pages. Anda boleh memasangnya pada skrin utama telefon seperti aplikasi.</p>
 
 <h3>Halaman penting</h3>
 <ul>
@@ -40,7 +40,7 @@ window.INFO_T = {
     html: `
 <h3>Peraturan penggunaan</h3>
 <p>Dilarang: spam, penipuan, ucapan kebencian, gangguan, kandungan dewasa, ugutan, dan berkongsi data peribadi orang lain. Siaran dan akaun yang melanggar boleh dipadam. Anda boleh melaporkan siaran dan menyekat pengguna lain pada bila-bila masa.</p>
-<p>Jurkon memeriksa tulisan sebelum dihantar supaya kekal selesa dan selaras dengan undang-undang yang berkuat kuasa di Indonesia:</p>
+<p>Jurnal Koneksi memeriksa tulisan sebelum dihantar supaya kekal selesa dan selaras dengan undang-undang yang berkuat kuasa di Indonesia:</p>
 <ul>
 <li><b>Tidak boleh dihantar:</b> promosi judi (judi dalam talian, togel, slot), kandungan dewasa dan kata-kata lucah, jual beli dadah, tawaran penipuan atau jual beli data peribadi, ugutan terhadap orang lain, ucapan kebencian terhadap suku, agama, kaum, atau golongan, serta nombor KTP/NIK.</li>
 <li><b>Diberi amaran:</b> kata-kata kasar dan nombor telefon. Anda boleh memperhalus tulisan atau tetap menghantarnya, tetapi siaran yang dilaporkan tetap boleh disemak dan dipadam.</li>
@@ -65,9 +65,9 @@ window.INFO_T = {
 <details class="faq"><summary>Saya terlupa kata laluan.</summary><div><p>Di halaman Log masuk, pilih <b>Lupa kata laluan</b>, masukkan e-mel anda, kemudian ikut pautan yang dihantar ke e-mel itu. Semak folder spam jika belum tiba dalam beberapa minit.</p></div></details>
 <details class="faq"><summary>Bagaimana menukar e-mel?</summary><div><p>Buka Profil, ketik ikon gear (Tetapan), isi <b>E-mel baharu</b>, kemudian ketik <b>Tukar e-mel</b>. Pautan pengesahan dihantar ke e-mel baharu (dan boleh juga ke e-mel lama). E-mel baharu hanya berkuat kuasa selepas pautannya diklik.</p></div></details>
 <details class="faq"><summary>Mengapa saya tidak boleh menukar nama, nama pengguna, atau foto?</summary><div><p>Pertukaran dihadkan setiap bulan supaya akaun tidak digunakan untuk menyamar atau menipu. Had ditetapkan semula pada 1 setiap bulan, dan baki kuota anda kelihatan pada skrin Ubah profil. Nama pengguna juga hanya boleh ditukar sekali sehari.</p></div></details>
-<details class="faq"><summary>Apakah maksud tanda semak biru dan emas?</summary><div><p>Tanda semak biru bermakna akaun telah disemak dan disahkan oleh pasukan Jurkon. Tanda semak emas bermakna akaun rasmi yang diurus terus oleh pasukan Jurkon. Tekan lama pada tanda semak untuk melihat keterangannya.</p></div></details>
+<details class="faq"><summary>Apakah maksud tanda semak biru dan emas?</summary><div><p>Tanda semak biru bermakna akaun telah disemak dan disahkan oleh pasukan Jurnal Koneksi. Tanda semak emas bermakna akaun rasmi yang diurus terus oleh pasukan Jurnal Koneksi. Tekan lama pada tanda semak untuk melihat keterangannya.</p></div></details>
 <h3>Menulis dan berinteraksi</h3>
-<details class="faq"><summary>Mengapa tulisan saya ditolak atau diberi amaran?</summary><div><p>Jurkon memeriksa tulisan sebelum dihantar. Kandungan seperti promosi judi, kandungan dewasa, penipuan, ugutan, ucapan kebencian, dan nombor KTP/NIK tidak boleh dihantar, manakala kata-kata kasar dan nombor telefon hanya diberi amaran. Semakan automatik boleh tersilap, jadi cuba ubah sedikit ayat anda. Butirannya ada di halaman <a href="aturan">Peraturan</a>.</p></div></details>
+<details class="faq"><summary>Mengapa tulisan saya ditolak atau diberi amaran?</summary><div><p>Jurnal Koneksi memeriksa tulisan sebelum dihantar. Kandungan seperti promosi judi, kandungan dewasa, penipuan, ugutan, ucapan kebencian, dan nombor KTP/NIK tidak boleh dihantar, manakala kata-kata kasar dan nombor telefon hanya diberi amaran. Semakan automatik boleh tersilap, jadi cuba ubah sedikit ayat anda. Butirannya ada di halaman <a href="aturan">Peraturan</a>.</p></div></details>
 <details class="faq"><summary>Mengapa muncul mesej “Terlalu cepat” atau “Had harian dicapai”?</summary><div><p>Ada had bilangan siaran, balasan, mesej, dan sukaan untuk mencegah spam. Akaun yang masih baharu (kira-kira 3 hari pertama) mendapat had yang lebih ketat. Tunggu sebentar atau cuba lagi esok.</p></div></details>
 <details class="faq"><summary>Bagaimana memadam siaran saya?</summary><div><p>Ketik ikon tong sampah pada siaran milik anda, kemudian sahkan. Siaran yang dipadam tidak dapat dikembalikan.</p></div></details>
 <details class="faq"><summary>Apakah bilangan “dilihat”?</summary><div><p>Bilangan orang berbeza yang telah melihat sesuatu siaran. Seorang dikira sekali sahaja, dan siaran anda sendiri tidak dikira.</p></div></details>
@@ -80,7 +80,7 @@ window.INFO_T = {
 <details class="faq"><summary>Bagaimana memadam akaun?</summary><div><p>Buka Tetapan kemudian pilih <b>Padam akaun</b>. Anda perlu menaip HAPUS untuk pengesahan. Pemadaman bersifat kekal: profil, siaran, sukaan, dan mesej yang anda hantar turut terpadam dan tidak dapat dipulihkan. Sebaiknya muat turun data anda terlebih dahulu.</p></div></details>
 <h3>Paparan</h3>
 <details class="faq"><summary>Bagaimana menukar tema?</summary><div><p>Dalam Tetapan ada tiga pilihan tema: Kertas, Cerah, dan Gelap.</p></div></details>
-<details class="faq"><summary>Bolehkah Jurkon dipasang seperti aplikasi?</summary><div><p>Boleh. Dalam pelayar telefon, buka menu kemudian pilih <b>Tambah ke skrin utama</b> atau <b>Pasang aplikasi</b>.</p></div></details>
+<details class="faq"><summary>Bolehkah Jurnal Koneksi dipasang seperti aplikasi?</summary><div><p>Boleh. Dalam pelayar telefon, buka menu kemudian pilih <b>Tambah ke skrin utama</b> atau <b>Pasang aplikasi</b>.</p></div></details>
 <h3>Masih perlukan bantuan?</h3>
 <p>Tulis kepada <span class="kontak-mail"></span>. Sertakan nama pengguna dan terangkan masalahnya (tangkapan skrin membantu). Jangan sekali-kali menghantar kata laluan.</p>`
   },
@@ -92,12 +92,12 @@ window.INFO_T = {
     html: `
 <p class="tgl">Kali terakhir dikemas kini: 1 November 2026</p>
 
-<p>Dasar ini menerangkan data apa yang dikumpulkan Jurnal Koneksi (“Jurkon”, “kami”), untuk apa ia digunakan, siapa yang boleh melihatnya, dan apa yang boleh anda lakukan terhadap data anda. Kami menulisnya seringkas dan sejelas mungkin.</p>
+<p>Dasar ini menerangkan data apa yang dikumpulkan Jurnal Koneksi (“Jurnal Koneksi”, “kami”), untuk apa ia digunakan, siapa yang boleh melihatnya, dan apa yang boleh anda lakukan terhadap data anda. Kami menulisnya seringkas dan sejelas mungkin.</p>
 
 <h3>1. Ringkasnya</h3>
 <ul>
 <li>Kami hanya menyimpan data yang diperlukan untuk menjalankan perkhidmatan.</li>
-<li>Data anda <b>tidak dijual</b>, dan Jurkon <b>tidak memaparkan iklan</b> serta tidak menggunakan penjejak iklan atau alat analitik pihak ketiga.</li>
+<li>Data anda <b>tidak dijual</b>, dan Jurnal Koneksi <b>tidak memaparkan iklan</b> serta tidak menggunakan penjejak iklan atau alat analitik pihak ketiga.</li>
 <li>E-mel dan mesej terus tidak dipaparkan kepada pengguna lain.</li>
 <li>Anda boleh memuat turun seluruh data anda dan memadam akaun pada bila-bila masa daripada Tetapan di halaman Profil.</li>
 </ul>
@@ -120,8 +120,8 @@ window.INFO_T = {
 
 <h3>4. Siapa yang boleh melihat apa</h3>
 <ul>
-<li><b>Profil dan siaran:</b> hanya ahli Jurkon yang sudah log masuk. Orang yang belum log masuk tidak dapat membacanya, kecuali catatan yang anda sendiri jadikan awam (lihat perkara berikut).</li>
-<li><b>Catatan awam (pilihan, bagi setiap catatan):</b> secara lalai semua catatan anda bersifat peribadi. Jika anda menjadikan sesuatu catatan utama awam, catatan itu, nama anda, dan @nama pengguna anda boleh dibaca sesiapa sahaja melalui pautannya dan boleh diindeks enjin carian seperti Google. Secara berasingan, anda boleh menanda pilihan supaya catatan itu turut muncul di halaman Teroka awam (jelajahi.html); tanpa tanda itu, catatan hanya boleh dibaca melalui pautannya. Catatan yang sudah awam sebelum ciri ini wujud tidak muncul dalam senarai kecuali anda menandainya sendiri. Anda boleh menjadikannya peribadi semula pada bila-bila masa; pautannya serta-merta berhenti berfungsi, tetapi salinan di luar Jurkon (tangkapan skrin, cache enjin carian) tidak dapat kami tarik balik. Catatan awam tidak boleh mengandungi pautan, e-mel, nombor telefon, atau sebutan @pengguna, dan pengurus boleh menarik balik status awam catatan yang melanggar peraturan.</li>
+<li><b>Profil dan siaran:</b> hanya ahli Jurnal Koneksi yang sudah log masuk. Orang yang belum log masuk tidak dapat membacanya, kecuali catatan yang anda sendiri jadikan awam (lihat perkara berikut).</li>
+<li><b>Catatan awam (pilihan, bagi setiap catatan):</b> secara lalai semua catatan anda bersifat peribadi. Jika anda menjadikan sesuatu catatan utama awam, catatan itu, nama anda, dan @nama pengguna anda boleh dibaca sesiapa sahaja melalui pautannya dan boleh diindeks enjin carian seperti Google. Secara berasingan, anda boleh menanda pilihan supaya catatan itu turut muncul di halaman Teroka awam (jelajahi.html); tanpa tanda itu, catatan hanya boleh dibaca melalui pautannya. Catatan yang sudah awam sebelum ciri ini wujud tidak muncul dalam senarai kecuali anda menandainya sendiri. Anda boleh menjadikannya peribadi semula pada bila-bila masa; pautannya serta-merta berhenti berfungsi, tetapi salinan di luar Jurnal Koneksi (tangkapan skrin, cache enjin carian) tidak dapat kami tarik balik. Catatan awam tidak boleh mengandungi pautan, e-mel, nombor telefon, atau sebutan @pengguna, dan pengurus boleh menarik balik status awam catatan yang melanggar peraturan.</li>
 <li><b>Foto profil:</b> disimpan dalam storan yang boleh dibuka melalui pautan terus. Sesiapa yang memiliki pautannya boleh membuka imej itu tanpa log masuk. Jangan muat naik foto yang anda tidak mahu kongsi secara terbuka.</li>
 <li><b>Senarai pengikut dan yang diikuti:</b> boleh dilihat oleh ahli yang sudah log masuk, termasuk siapa mengikuti siapa.</li>
 <li><b>Mesej terus:</b> hanya boleh dibaca oleh dua peserta perbualan.</li>
@@ -131,7 +131,7 @@ window.INFO_T = {
 <p>Sila ingat: apa sahaja yang anda tulis dalam siaran boleh disalin atau ditangkap skrin oleh ahli lain di luar kawalan kami.</p>
 
 <h3>5. Pihak ketiga yang membantu kami</h3>
-<p>Kami menggunakan perkhidmatan berikut untuk menjalankan Jurkon. Mereka memproses data mengikut fungsinya dan tertakluk kepada dasar mereka sendiri:</p>
+<p>Kami menggunakan perkhidmatan berikut untuk menjalankan Jurnal Koneksi. Mereka memproses data mengikut fungsinya dan tertakluk kepada dasar mereka sendiri:</p>
 <ul>
 <li><b>Supabase</b>: pangkalan data, pengesahan, dan storan fail (foto profil).</li>
 <li><b>GitHub Pages</b>: pengehosan halaman laman.</li>
@@ -140,11 +140,11 @@ window.INFO_T = {
 <li><b>Google</b>: hanya jika anda memilih log masuk dengan Google.</li>
 <li><b>Cloudflare Turnstile</b>: semakan keselamatan anti-bot di halaman log masuk dan daftar. Semasa semakan berjalan, pelayar anda menghubungi pelayan Cloudflare.</li>
 </ul>
-<p>Sebahagian perkhidmatan ini mungkin menyimpan data pada pelayan di luar Indonesia. Dengan menggunakan Jurkon, anda memahami bahawa data anda boleh diproses di luar negara oleh penyedia tersebut.</p>
+<p>Sebahagian perkhidmatan ini mungkin menyimpan data pada pelayan di luar Indonesia. Dengan menggunakan Jurnal Koneksi, anda memahami bahawa data anda boleh diproses di luar negara oleh penyedia tersebut.</p>
 
 <h3>6. Data yang disimpan pada peranti anda</h3>
-<p>Jurkon tidak menggunakan kuki iklan atau penjejak. Untuk berfungsi, aplikasi menyimpan dalam pelayar anda: sesi log masuk, pilihan tema paparan, pilihan bahasa, pilihan suapan (Awam atau Mengikuti), kiraan sementara percubaan log masuk yang gagal (untuk menghalang tekaan kata laluan berulang), cache sementara supaya halaman dimuatkan dengan pantas dan boleh dibuka ketika isyarat lemah, serta penanda sementara untuk bilangan dilihat dan pemberitahuan. Data ini boleh dipadam melalui tetapan pelayar atau apabila anda log keluar.</p>
-<p>Untuk memahami di mana pelawat baharu berhenti, Jurkon mengira langkah umum (membuka halaman pendaratan, menekan butang mula, membuka Teroka, membuka halaman log masuk) sebagai angka harian bagi setiap bahasa dalam pangkalan data kami sendiri. Angka ini tidak mengandungi IP, ID peranti, kuki, atau data yang boleh merujuk kepada seseorang, tidak menggunakan perkhidmatan analitik pihak ketiga, dan tidak direkodkan jika pelayar menghantar isyarat Do Not Track atau Global Privacy Control.</p>
+<p>Jurnal Koneksi tidak menggunakan kuki iklan atau penjejak. Untuk berfungsi, aplikasi menyimpan dalam pelayar anda: sesi log masuk, pilihan tema paparan, pilihan bahasa, pilihan suapan (Awam atau Mengikuti), kiraan sementara percubaan log masuk yang gagal (untuk menghalang tekaan kata laluan berulang), cache sementara supaya halaman dimuatkan dengan pantas dan boleh dibuka ketika isyarat lemah, serta penanda sementara untuk bilangan dilihat dan pemberitahuan. Data ini boleh dipadam melalui tetapan pelayar atau apabila anda log keluar.</p>
+<p>Untuk memahami di mana pelawat baharu berhenti, Jurnal Koneksi mengira langkah umum (membuka halaman pendaratan, menekan butang mula, membuka Teroka, membuka halaman log masuk) sebagai angka harian bagi setiap bahasa dalam pangkalan data kami sendiri. Angka ini tidak mengandungi IP, ID peranti, kuki, atau data yang boleh merujuk kepada seseorang, tidak menggunakan perkhidmatan analitik pihak ketiga, dan tidak direkodkan jika pelayar menghantar isyarat Do Not Track atau Global Privacy Control.</p>
 
 <h3>7. Berapa lama data disimpan dan cara memadamnya</h3>
 <p>Data disimpan selagi akaun anda aktif. Anda boleh memadam satu siaran pada bila-bila masa. Jika anda menggunakan <b>Padam akaun</b> di Tetapan, profil, siaran, sukaan, dan mesej yang anda hantar dipadam secara kekal dan tidak dapat dipulihkan. Salinan sandaran yang diurus penyedia infrastruktur boleh kekal untuk tempoh terhad sebelum dipadam secara automatik. Laporan yang diperlukan untuk menjaga keselamatan dan pematuhan undang-undang boleh kami simpan selagi diperlukan untuk tujuan itu.</p>
@@ -164,7 +164,7 @@ window.INFO_T = {
 <p>Kami menggunakan sekatan akses pada peringkat pangkalan data, sambungan disulitkan (HTTPS), dan pengehadan kadar untuk melindungi data anda. Namun begitu, tiada sistem yang benar-benar kebal. Gunakan kata laluan yang kuat dan unik, jangan kongsikan kepada sesiapa, dan segera hubungi kami jika anda mengesyaki akaun anda disalahgunakan. Jika berlaku kebocoran data yang berisiko kepada anda, kami akan memaklumkan mengikut peruntukan undang-undang yang berkuat kuasa.</p>
 
 <h3>10. Umur pengguna</h3>
-<p>Jurkon ditujukan kepada pengguna berumur sekurang-kurangnya 17 tahun. Kami tidak dengan sengaja mengumpulkan data daripada kanak-kanak di bawah umur tersebut. Jika anda ibu bapa atau penjaga dan mengetahui anak anda mendaftar, hubungi kami supaya akaunnya dapat dipadam.</p>
+<p>Jurnal Koneksi ditujukan kepada pengguna berumur sekurang-kurangnya 17 tahun. Kami tidak dengan sengaja mengumpulkan data daripada kanak-kanak di bawah umur tersebut. Jika anda ibu bapa atau penjaga dan mengetahui anak anda mendaftar, hubungi kami supaya akaunnya dapat dipadam.</p>
 
 <h3>11. Perubahan dasar</h3>
 <p>Dasar ini boleh dikemas kini. Tarikh kemas kini terakhir tercantum di bahagian atas halaman. Untuk perubahan yang penting, kami akan memaklumkan melalui aplikasi.</p>

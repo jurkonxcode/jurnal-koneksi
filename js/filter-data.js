@@ -19,7 +19,7 @@
 const FILTER_KATEGORI = {
   judi: {
     tingkat: 'blokir',
-    pesan: 'Promosi judi (judi online, togel, slot) dilarang di Indonesia dan tidak diperbolehkan di Jurkon.',
+    pesan: 'Promosi judi (judi online, togel, slot) dilarang di Indonesia dan tidak diperbolehkan di Jurnal Koneksi.',
     istilah: [
       'judi online', 'judol', 'judi slot', 'situs judi', 'agen judi', 'bandar judi', 'link judi', 'daftar judi',
       'slot gacor', 'slot online', 'slot maxwin', 'situs slot', 'link slot', 'daftar slot', 'bandar slot', 'agen slot',
@@ -29,7 +29,7 @@ const FILTER_KATEGORI = {
   },
   dewasa: {
     tingkat: 'blokir',
-    pesan: 'Konten dewasa atau kata vulgar bersifat seksual tidak diperbolehkan di Jurkon.',
+    pesan: 'Konten dewasa atau kata vulgar bersifat seksual tidak diperbolehkan di Jurnal Koneksi.',
     istilah: [
       'bokep', 'video bokep', 'link bokep', 'video syur', 'ngentot', 'ngewe', 'memek', 'kontol', 'peler',
       'open bo', 'jasa open bo', 'pijat plus', 'layanan esek', 'jual video dewasa'
@@ -37,7 +37,7 @@ const FILTER_KATEGORI = {
   },
   narkoba: {
     tingkat: 'blokir',
-    pesan: 'Jual-beli atau ajakan memakai narkoba melanggar hukum dan tidak diperbolehkan di Jurkon.',
+    pesan: 'Jual-beli atau ajakan memakai narkoba melanggar hukum dan tidak diperbolehkan di Jurnal Koneksi.',
     istilah: [
       'jual sabu', 'beli sabu', 'sabu murah', 'ready sabu', 'jual ganja', 'beli ganja', 'ready ganja',
       'jual narkoba', 'beli narkoba', 'jual ekstasi', 'jual pil koplo', 'jual tembakau gorila', 'jual inex'
@@ -45,7 +45,7 @@ const FILTER_KATEGORI = {
   },
   penipuan: {
     tingkat: 'blokir',
-    pesan: 'Tawaran yang mengarah ke penipuan, pembobolan, atau jual-beli data pribadi tidak diperbolehkan di Jurkon.',
+    pesan: 'Tawaran yang mengarah ke penipuan, pembobolan, atau jual-beli data pribadi tidak diperbolehkan di Jurnal Koneksi.',
     istilah: [
       'jual data nasabah', 'jual data pribadi', 'jual ktp', 'beli ktp', 'jasa bobol', 'jasa pembobolan', 'jasa hack',
       'jasa hacker', 'jual akun bank', 'sewa rekening', 'jual rekening', 'carding', 'pinjol cair', 'pinjaman cair'
@@ -62,7 +62,7 @@ const FILTER_KATEGORI = {
   },
   sara: {
     tingkat: 'blokir',
-    pesan: 'Ujaran kebencian terhadap suku, agama, ras, atau golongan tidak diperbolehkan di Jurkon.',
+    pesan: 'Ujaran kebencian terhadap suku, agama, ras, atau golongan tidak diperbolehkan di Jurnal Koneksi.',
     istilah: [
       'cina babi', 'kafir laknat', 'bunuh semua', 'bantai semua', 'halal darahnya', 'halalkan darah',
       'papua monyet', 'monyet papua', 'usir semua cina', 'usir cina'

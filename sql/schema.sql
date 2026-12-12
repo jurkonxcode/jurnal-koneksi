@@ -1,4 +1,4 @@
--- JURKON - Jalankan di Supabase: SQL Editor > New query > Run
+-- JURNAL KONEKSI - Jalankan di Supabase: SQL Editor > New query > Run
 create table profiles (
   id uuid primary key references auth.users on delete cascade,
   username text unique not null check (username ~ '^[a-z0-9_]{3,20}$'),

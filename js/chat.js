@@ -11,7 +11,7 @@
   $('#lawan').innerHTML = o && o.username
     ? '<a class="psn-profil" href="profil?u=' + encodeURIComponent(o.username) + '">' + isiLawan + '</a>'
     : '<span class="psn-profil">' + isiLawan + '</span>';
-  if (o && o.username) document.title = namaLawan + ' · Jurkon';
+  if (o && o.username) document.title = namaLawan + ' · Jurnal Koneksi';
   $('#teks').placeholder = t('chat.ph');   // nama lawan bicara sudah tampil di kepala halaman
   pasangHitung($('#teks'), $('#hitung'), 750);
   pasangFilter($('#teks'));
@@ -46,7 +46,7 @@
   }
   // true bila saling mengikuti. Bila jaringan gagal, anggap boleh: database tetap yang memutuskan.
   async function cekSalingIkuti() {
-    // Akun resmi (mis. asisten Jurkon) boleh dibalas tanpa saling mengikuti; database mengizinkan hal yang sama (migrasi 042).
+    // Akun resmi (mis. asisten Jurnal Koneksi) boleh dibalas tanpa saling mengikuti; database mengizinkan hal yang sama (migrasi 042).
     if (o && typeof AKUN_RESMI !== 'undefined' && AKUN_RESMI.includes(o.username)) return true;
     const { data, error } = await db.from('follows').select('follower_id,following_id')
       .or('and(follower_id.eq.' + saya.id + ',following_id.eq.' + lawanId + '),and(follower_id.eq.' + lawanId + ',following_id.eq.' + saya.id + ')');

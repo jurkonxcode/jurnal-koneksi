@@ -97,7 +97,7 @@
       info.style.color = 'var(--redup)'; info.textContent = t('pub.tersalin');
     };
     const bagi = d.querySelector('#pubBagi');
-    if (bagi) bagi.onclick = () => navigator.share({ url, title: 'Jurkon' }).catch(() => {});
+    if (bagi) bagi.onclick = () => navigator.share({ url, title: 'Jurnal Koneksi' }).catch(() => {});
     d.querySelector('#pubPrivat').onclick = async () => {
       const { error } = await db.rpc('jadikan_privat', { p_id: id });
       if (error) { info.style.color = ''; info.textContent = galatRamah(error); return; }

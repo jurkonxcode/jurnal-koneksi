@@ -1,4 +1,4 @@
--- JURKON 029: masa aktif lencana verified (permanen atau berbatas waktu).
+-- JURNAL KONEKSI 029: masa aktif lencana verified (permanen atau berbatas waktu).
 -- Jalankan SEKALI di Supabase: SQL Editor > New query > tempel semua > Run. Aman dijalankan ulang.
 -- Syarat: 028 sudah dijalankan. Jalankan SEBELUM mengunggah kode JS terbaru.
 --

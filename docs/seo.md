@@ -1,4 +1,4 @@
-# SEO dan pengindeksan Jurkon
+# SEO dan pengindeksan Jurnal Koneksi
 
 Situs statis (GitHub Pages) + Supabase. Catatan yang ada di kode:
 

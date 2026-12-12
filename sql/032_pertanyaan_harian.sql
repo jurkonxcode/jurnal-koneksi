@@ -1,5 +1,5 @@
 -- =====================================================================
--- JURKON 032: pertanyaan harian.
+-- JURNAL KONEKSI 032: pertanyaan harian.
 -- Satu pertanyaan sama untuk semua orang tiap hari (hari menurut WIB). Teks pertanyaan ada di klien
 -- (js/pertanyaan.js); database hanya menandai catatan mana yang menjawab pertanyaan hari apa.
 -- Idempoten, aman dijalankan ulang. Jalankan SEBELUM mengunggah kode JS terbaru.

@@ -1,4 +1,4 @@
--- JURKON 040: BRANKAS. Berkas pribadi (maks 10 MB, tanpa arsip/berkas program) yang dienkripsi DI PERANGKAT dengan sandi brankas.
+-- JURNAL KONEKSI 040: BRANKAS. Berkas pribadi (maks 10 MB, tanpa arsip/berkas program) yang dienkripsi DI PERANGKAT dengan sandi brankas.
 -- Server hanya menyimpan berkas terenkripsi dan kunci yang terbungkus; sandi tidak pernah dikirim dan TIDAK bisa dipulihkan.
 -- Jalankan SEKALI di Supabase: SQL Editor > New query > tempel semua > Run. Aman diulang.
 -- Prasyarat: schema.sql. Jalankan SEBELUM mengunggah kode JS terbaru (js/brankas.js).

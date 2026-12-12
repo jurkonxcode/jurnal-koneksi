@@ -1,4 +1,4 @@
--- JURKON 017: kirim FOTO dan PESAN SUARA di chat. Berkas hanya bisa dibuka 10 menit setelah dikirim.
+-- JURNAL KONEKSI 017: kirim FOTO dan PESAN SUARA di chat. Berkas hanya bisa dibuka 10 menit setelah dikirim.
 -- Jalankan SEKALI di Supabase: SQL Editor > New query > tempel semua > Run. Aman diulang.
 -- Prasyarat: schema.sql dan migrasi 002, 004, 007, 014 sudah dijalankan. Jalankan SEBELUM mengunggah kode JS terbaru.
 

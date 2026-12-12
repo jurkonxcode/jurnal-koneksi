@@ -7,7 +7,7 @@
       document.documentElement.style.display = 'none';
       try { window.top.location.href = window.self.location.href; } catch (e) { /* dilarang lintas-asal */ }
       // Bila gagal keluar dari bingkai, jangan biarkan halaman dimuat dalam keadaan tersembunyi-tapi-aktif.
-      throw new Error('Jurkon tidak boleh dimuat di dalam bingkai (iframe).');
+      throw new Error('Jurnal Koneksi tidak boleh dimuat di dalam bingkai (iframe).');
     }
   } catch (e) {
     if (window.top !== window.self) throw e;
@@ -35,7 +35,7 @@ window.Keamanan = {
 
 // 3) Tombol "Kembali" (<a href="index.html" data-kembali>). CSP situs tidak mengizinkan skrip sebaris, jadi
 //    href="javascript:history.back()" diblokir browser dan tombolnya mati. Di sini: kembali ke halaman sebelumnya
-//    bila berasal dari halaman Jurkon lain; bila tidak (tautan dibagikan, tab baru, atau dari halaman masuk),
+//    bila berasal dari halaman Jurnal Koneksi lain; bila tidak (tautan dibagikan, tab baru, atau dari halaman masuk),
 //    tautan biasa ke href-nya (beranda) yang berjalan, jadi pengguna tidak pernah terjebak.
 document.addEventListener('click', function (e) {
   var a = e.target && e.target.closest ? e.target.closest('a[data-kembali]') : null;
