@@ -26,6 +26,8 @@ if (!halaman.length) halaman = fs.readdirSync(AKAR).filter(f => f.endsWith('.htm
 function lihat(q, r) {
   let p = decodeURIComponent(q.url.split('?')[0]); if (p.endsWith('/')) p += 'index.html';
   let f = path.join(AKAR, p), kode = 200;
+  // Host sungguhan melayani URL tanpa ekstensi (/login -> login.html); server uji harus sama.
+  if (!path.extname(p) && !fs.existsSync(f) && fs.existsSync(f + '.html')) f += '.html';
   if (!fs.existsSync(f) || fs.statSync(f).isDirectory()) { f = path.join(AKAR, '404.html'); kode = 404; }
   let b = fs.readFileSync(f);
   if (f.endsWith('.html')) b = Buffer.from(b.toString().replace(/ integrity="[^"]*" crossorigin="anonymous"/g, ''));   // SRI menolak pustaka tiruan
