@@ -104,12 +104,12 @@ document.addEventListener('error', e => {
 }, true);
 
 const IK = {
-  suka: '<svg viewBox="0 0 24 24"><path d="M12 20.200C7 16.600 3.500 13.500 3.500 9.400A4.400 4.400 0 0 1 12 7.600a4.400 4.400 0 0 1 8.500 1.800c0 4.100-3.500 7.200-8.500 10.800z"/><circle class="sp" cx="12" cy="12.4" r="1.2"/></svg>',
-  balas: '<svg viewBox="0 0 24 24"><path d="M19.500 17v-2.500a4.500 4.500 0 0 0-4.500-4.500H8"/><path d="M11.500 6.500 8 10l3.500 3.500"/><circle class="sp" cx="19.5" cy="19" r="1.3"/></svg>',
-  lapor: '<svg viewBox="0 0 24 24"><path d="M5 4h12l-2.500 4 2.500 4H5"/><path d="M5 4v14.500"/><circle class="sp" cx="5" cy="20.4" r="1.2"/></svg>',
-  hapus: '<svg viewBox="0 0 24 24"><path d="M4.500 7h15"/><path d="M6.500 7l.8 11.500a2 2 0 0 0 2 1.900h5.400a2 2 0 0 0 2-1.900L17.500 7"/><path d="M9.500 7V5a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v2"/><path d="M12 11v5"/></svg>',
-  bagikan: '<svg viewBox="0 0 24 24"><path d="M4 14v3.500A2.500 2.500 0 0 0 6.500 20h11a2.500 2.500 0 0 0 2.500-2.500V14"/><path d="M12 13.500V4.500M8.500 8 12 4.500 15.500 8"/><circle class="sp" cx="12" cy="16.2" r="1.2"/></svg>',
-  mata: '<svg viewBox="0 0 24 24"><path d="M6 20v-5.600M12 20V8.400M18 20V5.400"/><circle class="sp" cx="6" cy="13" r="1.4"/><circle class="sp" cx="12" cy="7" r="1.4"/><circle class="sp" cx="18" cy="4" r="1.4"/></svg>'
+  suka: '<svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z"/></svg>',
+  balas: '<svg viewBox="0 0 24 24"><path d="M9.5 6.5 4 12l5.5 5.5"/><path d="M4.5 12H14a5.5 5.5 0 0 1 5.5 5.5V19"/></svg>',
+  lapor: '<svg viewBox="0 0 24 24"><path d="M6 4.5v15"/><path d="M6 5h11l-2.5 3.5L17 12H6"/></svg>',
+  hapus: '<svg viewBox="0 0 24 24"><path d="M5 7h14"/><path d="M9.5 7V5.2c0-.4.3-.7.7-.7h3.6c.4 0 .7.3.7.7V7"/><path d="M6.8 7l.7 11a1.8 1.8 0 0 0 1.8 1.7h5.4a1.8 1.8 0 0 0 1.8-1.7l.7-11"/></svg>',
+  bagikan: '<svg viewBox="0 0 24 24"><path d="M12 15V4.5"/><path d="m8 8.5 4-4 4 4"/><path d="M5 13v4.5A1.5 1.5 0 0 0 6.5 19h11a1.5 1.5 0 0 0 1.5-1.5V13"/></svg>',
+  mata: '<svg viewBox="0 0 24 24"><path d="M6 19v-6M12 19V6M18 19v-9"/></svg>'
 };
 
 // 1.234 -> "1,2 rb", 1.500.000 -> "1,5 jt" (angka kecil apa adanya)
@@ -313,11 +313,11 @@ function htmlPost(p, saya, opsi) {
 }
 
 const IKON = {
-  pena: '<svg viewBox="0 0 24 24"><path d="M19.500 4.500C13 4.500 8.500 8 7 14.500l-1.500 5 5-1.500c6.500-1.500 9-7.500 9-13.500z"/><path d="M5.500 19.500 13 12"/><circle class="sp" cx="5.5" cy="19.5" r="1.2"/></svg>',
-  cari: '<svg viewBox="0 0 24 24"><circle class="dl" cx="10.500" cy="10.500" r="6.500"/><path d="m15.300 15.300 4.700 4.700"/><circle class="sp" cx="10.5" cy="10.5" r="1.6"/></svg>',
-  pesan: '<svg viewBox="0 0 24 24"><path class="dl" d="M4 6.500A2.500 2.500 0 0 1 6.500 4h11A2.500 2.500 0 0 1 20 6.500v7a2.500 2.500 0 0 1-2.500 2.500H10l-4.500 4v-4A2.500 2.500 0 0 1 4 13.500z"/><path d="M9.600 10h4.800"/><circle class="sp" cx="8.4" cy="10" r="1.2"/><circle class="sp" cx="15.6" cy="10" r="1.2"/></svg>',
-  balas: '<svg viewBox="0 0 24 24"><path d="M19.500 17v-2.500a4.500 4.500 0 0 0-4.500-4.500H8"/><path d="M11.500 6.500 8 10l3.500 3.500"/><circle class="sp" cx="19.5" cy="19" r="1.3"/></svg>',
-  suka: '<svg viewBox="0 0 24 24"><path d="M12 20.200C7 16.600 3.500 13.500 3.500 9.400A4.400 4.400 0 0 1 12 7.600a4.400 4.400 0 0 1 8.500 1.800c0 4.100-3.500 7.200-8.500 10.800z"/><circle class="sp" cx="12" cy="12.4" r="1.2"/></svg>'
+  pena: '<svg viewBox="0 0 24 24"><path d="M5 19l.9-4 9.8-9.8a2 2 0 0 1 2.8 2.8L8.7 17.8z"/><path d="m14.2 6.8 3 3"/></svg>',
+  cari: '<svg viewBox="0 0 24 24"><circle class="dl" cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>',
+  pesan: '<svg viewBox="0 0 24 24"><path class="dl" d="M5 5.5h14A1.5 1.5 0 0 1 20.5 7v9a1.5 1.5 0 0 1-1.5 1.5h-9L5.5 21v-3.5H5A1.5 1.5 0 0 1 3.5 16V7A1.5 1.5 0 0 1 5 5.5z"/></svg>',
+  balas: '<svg viewBox="0 0 24 24"><path d="M9.5 6.5 4 12l5.5 5.5"/><path d="M4.5 12H14a5.5 5.5 0 0 1 5.5 5.5V19"/></svg>',
+  suka: '<svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z"/></svg>'
 };
 
 function kosong(ikon, judul, teks, href, label) {
@@ -481,11 +481,11 @@ try { db.auth.onAuthStateChange(ev => { if (ev === 'SIGNED_OUT') hapusCacheLokal
 // Semua angka tambahan diambil satu kali lewat statistik_posting lalu ditempel ke kartu.
 // Bila migrasi belum dijalankan, bagian ini berhenti diam-diam dan kartu tampil seperti biasa.
 const IK2 = {
-  ios: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.500" width="10" height="19" rx="2.400"/><path d="M10.500 5.500h3"/><circle class="sp" cx="12" cy="18.4" r="1.2"/></svg>',
-  android: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.500" width="10" height="19" rx="2.400"/><circle class="sp" cx="12" cy="5.4" r="1.1"/><path d="M10 18.500h4"/></svg>',
-  web: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><circle class="sp" cx="12" cy="10" r="1.4"/></svg>',
-  tidaksuka: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.200C7 16.600 3.500 13.500 3.500 9.400A4.400 4.400 0 0 1 12 7.600a4.400 4.400 0 0 1 8.500 1.800c0 4.100-3.500 7.200-8.500 10.800z"/><path d="m12.300 8.500-2 3.400 3 2.100-1.500 3.200"/></svg>',
-  ulang: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11V9.500A2.500 2.500 0 0 1 7.500 7H17"/><path d="M14.500 4.500 17 7l-2.500 2.500"/><path d="M19 13v1.500a2.500 2.500 0 0 1-2.500 2.500H7"/><path d="M9.500 19.500 7 17l2.500-2.500"/></svg>'
+  ios: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 5.5h3"/></svg>',
+  android: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>',
+  web: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>',
+  tidaksuka: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z"/><path d="m12.6 8.4-2.1 3.6 3 2-1.5 3.6"/></svg>',
+  ulang: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11V9.5A2.5 2.5 0 0 1 6.5 7H19"/><path d="m16.5 4.5 2.5 2.5-2.5 2.5"/><path d="M20 13v1.5a2.5 2.5 0 0 1-2.5 2.5H5"/><path d="m7.5 19.5-2.5-2.5 2.5-2.5"/></svg>'
 };
 const NAMA_PERANGKAT = { ios: 'iOS', android: 'Android', web: 'Web' };
 

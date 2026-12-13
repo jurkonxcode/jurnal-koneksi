@@ -1910,3 +1910,31 @@ svg .dl{fill:none}
   .jl-saran-baris{padding-left:24px;padding-right:24px;scroll-padding-inline:24px}
   #tabJelajah{padding-left:24px;padding-right:24px}
 }
+
+/* ===== IKON v2 "Garis halus" =====
+   Garis 1.6, tanpa simpul; bidang .dl terisi lembut saat aktif. Ukuran mengikuti perangkat:
+   HP (bilah bawah), tablet (menu samping hanya ikon), desktop (menu samping dengan teks). */
+.nav svg,.post .aksi svg,.profil-panel .pp-btn svg,.header-lonceng svg,.ikon-btn svg{stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.nav a.nav-tulis svg{stroke-width:2}
+.post .aksi .btn-suka.sudah svg{fill:currentColor;fill-opacity:.2}
+.nav a svg,.post .aksi svg{transition:transform .15s ease}
+/* HP: ikon nyaman disentuh (area ketuk minimal 44px) */
+.nav svg{width:23px;height:23px}
+.post .aksi svg{width:20px;height:20px}
+@media (pointer:coarse){.post .aksi button,.post .aksi a{min-height:44px}}
+/* Tablet: menu samping hanya ikon */
+@media (min-width:768px){
+  .nav svg{width:25px;height:25px}
+  .post .aksi svg{width:20px;height:20px}
+  .profil-panel .pp-btn svg{width:22px;height:22px}
+}
+/* Desktop: ikon sejajar teks menu, efek hover halus */
+@media (min-width:1100px){
+  .nav svg{width:24px;height:24px}
+  .post .aksi svg{width:21px;height:21px}
+}
+@media (hover:hover){
+  .post .aksi button:hover svg,.post .aksi a:hover svg{transform:scale(1.08)}
+  .nav a:hover svg{transform:scale(1.06)}
+}
+@media (prefers-reduced-motion:reduce){.nav a svg,.post .aksi svg{transition:none}.post .aksi button:hover svg,.post .aksi a:hover svg,.nav a:hover svg{transform:none}}
