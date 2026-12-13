@@ -1,4 +1,4 @@
-Contact: mailto:info.com
+Contact: mailto:info@gowithdme.com
 Expires: 2027-10-31T00:00:00.000Z
 Preferred-Languages: id, en
 Canonical: https://jurkon.my.id/.well-known/security.txt
