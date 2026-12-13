@@ -183,3 +183,18 @@ html:root body.login main{
 /* Kotak CAPTCHA tidak boleh melebihi kolom */
 #captcha{max-width:100%}
 #captcha iframe{max-width:100%}
+
+/* ---------- Masuk dengan akun sosial (Google, Facebook, Discord, GitHub, Spotify) + tautan email ----------
+   Hanya memakai variabel tema yang sudah ada, jadi ikut Kertas/Terang/Gelap/Kaca/Awan. */
+.lg-atau{display:flex;align-items:center;gap:12px;margin:2px 0 0;font-size:12px;color:var(--redup)}
+.lg-atau::before,.lg-atau::after{content:"";flex:1;height:1px;background:var(--garis)}
+.lg-sosial{display:grid;gap:8px}
+.lg-sosial .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:44px;font-size:15px;letter-spacing:-.01em}
+.lg-sosial .btn svg{flex:none;width:20px;height:20px}
+.lg-ikon-baris{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.lg-sosial .btn.lg-ikon{padding:0}
+.lg-sosial .btn.lg-ikon svg{width:22px;height:22px}
+.lg-sosial .btn:focus-visible{outline:2px solid var(--aksen);outline-offset:2px}
+.lg-sosial .btn:disabled{opacity:.6}
+@media (min-width:600px){.lg-sosial .btn{min-height:42px;font-size:14.5px}}
+@media (min-width:960px){.lg-sosial .btn{min-height:46px;font-size:15px}}

@@ -70,6 +70,7 @@ function terjemah(m) {
   if (/already registered|already been registered/i.test(m)) return t('auth.e.sudahAda');
   if (/password should be at least|weak password/i.test(m)) return t('auth.e.sandiLemah');
   if (/valid email|invalid email|unable to validate email/i.test(m)) return t('auth.e.emailInvalid');
+  if (/provider is not enabled|unsupported provider/i.test(m)) return t('auth.e.sosialMati');
   if (/rate limit|too many/i.test(m)) return t('auth.e.terlaluBanyak');
   if (/failed to fetch|networkerror|load failed|network request/i.test(m)) return t('err.offline');
   return t('err.umum');   // jangan menampilkan pesan mentah dari server
@@ -98,9 +99,9 @@ function gerbang(lewatiKunci) {
 }
 async function jalankan(tombol, fn) {
   galat.textContent = ''; galat.classList.remove('ok'); galat.setAttribute('role', 'alert');
-  const teks = tombol.textContent;
-  tombol.disabled = true; tombol.textContent = t('auth.memproses');
-  try { await fn(); } finally { tombol.disabled = false; tombol.textContent = teks; }
+  const teks = tombol.innerHTML;   // innerHTML: ikon SVG di dalam tombol ikut kembali
+  tombol.disabled = true; if (!tombol.classList.contains('lg-ikon')) tombol.textContent = t('auth.memproses');
+  try { await fn(); } finally { tombol.disabled = false; tombol.innerHTML = teks; }
 }
 
 // Catat lokasi/perangkat sesi baru (js/sesi.js). Gagal atau lambat tidak boleh menghalangi masuk: tunggu paling lama 2,5 detik.
@@ -149,11 +150,36 @@ if ($('#daftar')) $('#daftar').onclick = function () {
     else { await catatSesiCepat(); location.href = lanjutAman() || '/'; }
   });
 };
-// Masuk dengan Google (OAuth lewat Supabase)
-if ($('#google')) $('#google').onclick = function () {
+// Masuk dengan akun sosial (OAuth lewat Supabase): Google, Facebook, Discord, GitHub, Spotify.
+// Penyedia harus diaktifkan di Supabase (Authentication > Providers); bila belum, pesannya ramah, bukan galat mentah.
+// Pengguna baru otomatis lewat alur yang sama: selamat.html (pilih username) lalu mulai.html (onboarding).
+const NAMA_SOSIAL = { google: 'Google', facebook: 'Facebook', discord: 'Discord', github: 'GitHub', spotify: 'Spotify' };
+document.querySelectorAll('[data-oauth]').forEach(btn => {
+  btn.onclick = function () {
+    const p = btn.dataset.oauth, nama = NAMA_SOSIAL[p] || p;
+    jalankan(this, async () => {
+      const opsi = { redirectTo: location.origin + '/' };
+      if (p === 'google') opsi.queryParams = { prompt: 'select_account' };
+      const { error } = await db.auth.signInWithOAuth({ provider: p, options: opsi });
+      if (error) galat.textContent = t('auth.gagalSosial', { p: nama, pesan: terjemah(error.message) });
+    });
+  };
+});
+// Masuk lewat tautan sekali pakai yang dikirim ke email (khusus akun yang sudah ada).
+if ($('#tautan')) $('#tautan').onclick = function () {
+  const a = periksa(false); if (!a) { galat.textContent = t('auth.isiEmailDulu'); return; }
+  if (!gerbang(false).ok) return;
   jalankan(this, async () => {
-    const { error } = await db.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.origin + '/' } });
-    if (error) galat.textContent = t('auth.gagalGoogle', { pesan: terjemah(error.message) });
+    const opsi = { emailRedirectTo: location.origin + '/', shouldCreateUser: false };
+    if (adaCaptcha()) opsi.captchaToken = pakaiToken();
+    const { error } = await db.auth.signInWithOtp({ email: a.email, options: opsi });
+    if (error) {
+      catatGagal();
+      const tidakAda = /signups? not allowed|not found/i.test(error.message);
+      galat.textContent = tidakAda ? t('auth.tautanTidakAda') : t('auth.gagalKirim', { pesan: terjemah(error.message) });
+      return;
+    }
+    galat.classList.add('ok'); galat.setAttribute('role', 'status'); galat.textContent = t('auth.tautanTerkirim');
   });
 };
 if ($('#lupa')) $('#lupa').onclick = function (e) {
