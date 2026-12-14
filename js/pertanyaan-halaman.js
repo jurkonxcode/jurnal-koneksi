@@ -89,7 +89,7 @@
   $('#pq-kepala').addEventListener('click', e => {
     if (e.target.closest('.pq-jawab') && window.Tulis) window.Tulis.buka({ pertanyaan: { tgl, teks } });
   });
-  document.addEventListener('jurkon:terkirim', e => {
+  document.addEventListener('jk:terkirim', e => {
     if (!e.detail || e.detail.mode !== 'jawab') return;
     e.preventDefault(); kepala(); muat(); window.scrollTo({ top: 0 });
   });

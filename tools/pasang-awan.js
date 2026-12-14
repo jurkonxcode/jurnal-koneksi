@@ -41,7 +41,7 @@ ganti('css/style.css', c, c + '\n.tema-opsi i.a{background:linear-gradient(135de
 let sw = baca('sw.js');
 if (sw.includes('/css/tema-awan.css')) console.log('  sudah ada : sw.js');
 else if (!sw.includes("'/css/tema-kaca.css', ")) { console.error('  GAGAL     : sw.js - tema Kaca belum terdaftar'); galat = true; }
-else { sw = sw.replace(/jurkon-v(\d+)/, (m, n) => 'jurkon-v' + (+n + 1)).replace("'/css/tema-kaca.css', ", "'/css/tema-kaca.css', '/css/tema-awan.css', "); tulis('sw.js', sw); console.log('  diubah    : sw.js'); }
+else { sw = sw.replace(/jurnal-koneksi-v(\d+)/, (m, n) => 'jurnal-koneksi-v' + (+n + 1)).replace("'/css/tema-kaca.css', ", "'/css/tema-kaca.css', '/css/tema-awan.css', "); tulis('sw.js', sw); console.log('  diubah    : sw.js'); }
 
 if (!galat) { console.log('  membangun ulang bahasa...'); cp.execFileSync('node', [path.join(__dirname, 'pecah-bahasa.js')], { stdio: 'inherit' }); }
 console.log(galat ? '\nAda langkah yang gagal, periksa pesan di atas.' : '\nSelesai. Tema Awan terpasang.');

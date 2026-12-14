@@ -30,7 +30,7 @@ semua.sort();
 const h = crypto.createHash('sha1');
 h.update(sw.replace(/const CACHE = '[^']*';/, ''));   // sw.js sendiri, tanpa baris versinya
 for (const f of semua) { h.update(path.relative(akar, f)); h.update(fs.readFileSync(f)); }
-const versi = 'jurkon-' + h.digest('hex').slice(0, 8);
+const versi = 'jurnal-koneksi-' + h.digest('hex').slice(0, 8);
 
 const baru = sw.replace(/const CACHE = '[^']*';/, "const CACHE = '" + versi + "';");
 if (baru !== sw) { fs.writeFileSync(swPath, baru); console.log('CACHE diperbarui menjadi ' + versi + ' (' + semua.length + ' berkas diperiksa)'); }

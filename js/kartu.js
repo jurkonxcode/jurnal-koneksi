@@ -195,7 +195,7 @@
     });
     d.querySelector('#kartuNama').onchange = e => { tampilNama.v = e.target.checked; gambarUlang(); };
     d.querySelector('#kartuTutup').onclick = () => d.close();
-    const berkas = () => new File([terakhir], 'jurkon-catatan-' + String(idPost).slice(0, 8) + '.png', { type: 'image/png' });
+    const berkas = () => new File([terakhir], 'jurnal-koneksi-catatan-' + String(idPost).slice(0, 8) + '.png', { type: 'image/png' });
     d.querySelector('#kartuUnduh').onclick = () => {
       if (!terakhir) return;
       const a = document.createElement('a'); a.href = URL.createObjectURL(terakhir); a.download = berkas().name;

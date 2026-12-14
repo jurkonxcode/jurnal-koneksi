@@ -2,7 +2,7 @@
 // (2) menampilkan daftar perangkat di Pengaturan > Keamanan, dan mengeluarkan perangkat lain.
 // Lokasi dan provider ditentukan di SERVER dari IP permintaan; klien tidak mengirim lokasi apa pun.
 (function () {
-  const KUNCI = 'jurkon_sesi_dicatat';
+  const KUNCI = 'jk_sesi_dicatat';
   const JEDA = 60 * 60 * 1000;                        // catat ulang paling cepat tiap 1 jam (IP bisa berganti)
   const tr = (k, v) => (window.t ? window.t(k, v) : k);
   const lolos = s => (window.esc ? window.esc(s) : String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])));

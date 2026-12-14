@@ -171,7 +171,7 @@
     ta.value = ''; ta.dispatchEvent(new Event('input'));
     tutup();
     toast(info.mode === 'jawab' ? t('pq.terkirim') : baris.terbuka_pada ? t('tulis.kapsulTerkirim', { tgl: tglPanjang(baris.terbuka_pada) }) : t('tulis.terkirim'));
-    document.dispatchEvent(new CustomEvent('jurkon:terkirim', { detail: info, cancelable: true }));
+    document.dispatchEvent(new CustomEvent('jk:terkirim', { detail: info, cancelable: true }));
   }
 
   // o: {} (catatan baru) | { balas: idPosting, kartu: elemen } | { kutip: idPosting }

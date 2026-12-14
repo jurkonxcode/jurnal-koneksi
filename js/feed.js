@@ -81,7 +81,7 @@ function pilihFeed(f, fokus) {
   pilihFeed(bacaFeed());
   ringkasanHarian();
   // Catatan baru dari lembar tulis langsung muncul di feed
-  document.addEventListener('jurkon:terkirim', e => {
+  document.addEventListener('jk:terkirim', e => {
     if (e.detail && e.detail.mode === 'balas') return;
     e.preventDefault(); muat(); window.scrollTo({ top: 0 });
   });

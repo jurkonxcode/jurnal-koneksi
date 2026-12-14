@@ -17,7 +17,7 @@ const BAHASA = [  // [hreflang, alamat, berkas]; grup ini saling menunjuk
   ['es', '/es/', 'es/index.html'], ['fr', '/fr/', 'fr/index.html'], ['hi', '/hi/', 'hi/index.html'], ['ar', '/ar/', 'ar/index.html'], ['ko', '/ko/', 'ko/index.html']];
 const X_DEFAULT = 'en';
 const TUNGGAL = [  // [alamat, berkas]; halaman info (tentang dst.) ada di GRUP_INFO di bawah
-  ['/jelajahi', 'jelajahi.html'], ['/login', 'login.html'], ['/daftar', 'daftar.html'], ['/tempat-curhat-tanpa-algoritma', 'tempat-curhat-tanpa-algoritma.html'], ['/proses-membangun-jurkon', 'proses-membangun-jurkon.html'],];
+  ['/jelajahi', 'jelajahi.html'], ['/login', 'login.html'], ['/daftar', 'daftar.html'], ['/tempat-curhat-tanpa-algoritma', 'tempat-curhat-tanpa-algoritma.html'], ['/proses-membangun-jurnal-koneksi', 'proses-membangun-jurnal-koneksi.html'],];
 
 const hari = new Date().toISOString().slice(0, 10);
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');

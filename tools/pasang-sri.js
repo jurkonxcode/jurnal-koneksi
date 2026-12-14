@@ -2,7 +2,7 @@
 // SRI membuat browser MENOLAK pustaka bila isinya berubah di CDN (mis. CDN diretas), jadi skrip curang tidak ikut jalan.
 //
 // Pakai (butuh internet, jalankan di komputer Anda):   node tools/pasang-sri.js
-// Setelah itu naikkan versi CACHE di sw.js (mis. jurkon-v31 -> jurkon-v32) dan unggah ulang.
+// Setelah itu naikkan versi CACHE di sw.js (mis. jurnal-koneksi-v31 -> jurnal-koneksi-v32) dan unggah ulang.
 // Jalankan ulang setiap kali versi pustaka diganti (versi sekarang: 2.45.4).
 const fs = require('fs'), path = require('path'), https = require('https'), crypto = require('crypto');
 const VERSI = '2.45.4';

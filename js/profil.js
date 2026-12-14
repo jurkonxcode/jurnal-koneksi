@@ -721,6 +721,6 @@ async function bukaDaftarOrang(jenis) {
 }
 
 // Catatan/balasan baru dari lembar tulis: segarkan daftar bila sedang melihat profil sendiri
-document.addEventListener('jurkon:terkirim', () => {
+document.addEventListener('jk:terkirim', () => {
   if (profil && saya && profil.id === saya.id && typeof tampilTab === 'function') tampilTab();
 });

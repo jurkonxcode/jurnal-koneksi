@@ -43,9 +43,9 @@ ganti('css/style.css', g, g + '\n.tema-opsi i.c{background:linear-gradient(135de
 // 4. sw.js (cache offline + naikkan versi supaya HP memuat CSS baru)
 let sw = baca('sw.js');
 if (sw.includes('/css/tema-kaca.css')) console.log('  sudah ada : sw.js');
-else if (!/jurkon-v\d+/.test(sw) || !sw.includes("'/css/style.css', ")) { console.error('  GAGAL     : sw.js - pola tidak cocok'); galat = true; }
+else if (!/jurnal-koneksi-v\d+/.test(sw) || !sw.includes("'/css/style.css', ")) { console.error('  GAGAL     : sw.js - pola tidak cocok'); galat = true; }
 else {
-  sw = sw.replace(/jurkon-v(\d+)/, (m, n) => 'jurkon-v' + (+n + 1)).replace("'/css/style.css', ", "'/css/style.css', '/css/tema-kaca.css', ");
+  sw = sw.replace(/jurnal-koneksi-v(\d+)/, (m, n) => 'jurnal-koneksi-v' + (+n + 1)).replace("'/css/style.css', ", "'/css/style.css', '/css/tema-kaca.css', ");
   tulis('sw.js', sw); console.log('  diubah    : sw.js');
 }
 

@@ -119,6 +119,6 @@ async function pqStatus(tgl, saya) {
   el.addEventListener('click', e => {
     if (e.target.closest('.pq-jawab') && window.Tulis) window.Tulis.buka({ pertanyaan: { tgl, teks } });
   });
-  document.addEventListener('jurkon:terkirim', e => { if (e.detail && e.detail.mode === 'jawab') gambar(); });
+  document.addEventListener('jk:terkirim', e => { if (e.detail && e.detail.mode === 'jawab') gambar(); });
   gambar();
 })();
